@@ -175,6 +175,14 @@ Le propriétaire prévoit d’installer plus tard une sonde plus récente. La la
 | TunerStudio | `egoType` = Wide Band ; Tools → Calibrate AFR Sensor : préréglage AEM ou « linéaire » avec les deux points de la notice | `speeduino.ini` 202402 (`egoType`, `std_ms2geno2`) | code officiel |
 | Prudence | Contrefaçons signalées sur des kits AEM vendus en ligne : acheter chez un vendeur reconnu, vérifier la marque Bosch gravée sur la sonde | avis eBay cité par la recherche | témoignage isolé |
 
+#### Autres contrôleurs possibles (2/12/2026)
+
+| Contrôleur | Ce qui est sourcé | Source |
+|---|---|---|
+| **Zada Tech**, contrôleur seul (sans jauge) + LSU 4.9 | Sortie analogique **linéaire 0 V = 7,4 AFR → 5 V = 22,39 AFR** ; 1,8 m de câble | [turbozentrum.de](https://www.turbozentrum.de/Wideband-AFR-controller-74-224-and-Bosch-LSU-49-sensor-Zada-Tech) (revendeur) |
+| **Bosch Motorsport Lambdatronic LT4** | Jusqu'à 4 sondes LSU 4.2 / 4.9 / Mini-LSU 4.9 ; **4 sorties 0-5 V** configurables (logiciel RaceCon / Modas Sport) ; plage lambda 0,75-10,12 ; matériel de compétition | [Bosch Motorsport, fiche LT4](https://www.bosch-motorsport.com/content/downloads/raceparts/Resources/pdf/Data%20Sheet_75422859_Lambdatronic_LT4.pdf) (officiel) |
+| **Lecteur maison** (branche `Lamdba` du dépôt) | Pico, sonde LSU ADV pilotée directement, schéma provisoire du 4/11, jamais essayé | `lecteur-lambda/` sur la branche `Lamdba` |
+
 ### Variantes lambda explicitement listées par Denso
 
 Le [catalogue officiel Denso 2024, page imprimée 66](https://assets.denso-am.eu/production/attachments/DENSO-Lambda-Sensors-Product-Catalogue-2024.pdf) comporte les lignes suivantes pour le **D16Y3**. Ce sont des références de remplacement Denso, pas des numéros de pièces Honda d’origine.
