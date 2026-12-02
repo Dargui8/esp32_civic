@@ -1,5 +1,7 @@
 # À faire — D16Y3 / Speeduino
 
+Pièces et capteurs à acheter : `LISTE-DE-SOUHAITS.md`.
+
 Dernière mise à jour : 26 novembre 2026 (plan n° 3 : carte à changer ou pas). Les constats et leurs sources sont dans `cartographies/README.md` (essais, journaux) et `fiches-techniques/README.md` (pièces, recherches).
 
 ## Plan n° 3 (26/11) — Carte Speeduino : la changer ou pas, et repartir propre
