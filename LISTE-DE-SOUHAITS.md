@@ -22,6 +22,20 @@ Demande du propriétaire (2/12/2026) : des sondes **toutes Bosch**, pour saisir 
 - L'emplacement et l'adaptateur du PST 1 sur le collecteur ; si ce n'est pas possible, garder le MPX4250 de la carte pour la pression et chercher une sonde d'air Bosch filetée.
 - Les numéros relevés sur les pièces reçues (des variantes 0 281 / 0 261 existent pour les capteurs combinés).
 
+## 0 bis. Capteurs en plus que la carte sait lire (firmware 202402)
+
+Entrées déjà prises sur la v0.4 : A0 air, A1 eau, A2 papillon, A3 MAP, A4 batterie, A5 baromètre (par JP11), A8 lambda. Libres sur l'Arduino Mega : A6, A7, A9 à A15 (A9 et A10 sortis sur le petit connecteur de la carte, à côté de « VSS » et « D21 », photo du 26/11). Réglages vérifiés dans `speeduino.ini` 202402.
+
+| Priorité | Capteur | Ce qu'il apporte | Réglage Speeduino | Pièce |
+|---|---|---|---|---|
+| 1 | **Pression d'huile** | Coupure moteur automatique si la pression tombe (protection) + journal | `oilPressureEnable`, `oilPressurePin` (ex. A10), `oilPressureProtEnbl`, `oilPressureProtTime`, `engineProtectType` | Capteur de pression Bosch 0-5 V (type PST-F 1, à choisir pour l'huile) + raccord sur le bloc |
+| 2 | **Pression d'essence** | Vérifie le régulateur en continu, explique un mélange pauvre | `fuelPressureEnable`, `fuelPressurePin` (ex. A9) | Bosch **PST-F 1** (fiche dans le dépôt) + raccord sur la rampe |
+| 3 | **Vitesse du véhicule** | Vitesse et rapport engagé dans les journaux ; utile pour le ralenti en roulant | `vssMode` (impulsions par km), `vssPin` (entrée « VSS » de la carte) | **Déjà sur la voiture** : capteur VSS 3 fils de la boîte (manuel 23-114) — seulement le câblage |
+| 4 | **Baromètre en continu** | Correction de l'altitude et de la météo pendant la marche, pas seulement au démarrage | `useExtBaro`, `baroPin` A5 | **Gratuit si le MAP passe au Bosch PST 1** : le MPX4250 de la carte devient baromètre (JP11 ponté 2-3) |
+| 5 | **Contacteur de direction assistée / climatisation** | Monte le ralenti quand la direction ou la clim force | `idleUpEnabled`, `idleUpPin` | Contacteur d'origine de la Civic s'il existe — seulement le câblage |
+| plus tard | Contacteur d'embrayage | Launch control, passage à la volée (piste) | `launchPin` (JP10) | Contacteur de pédale |
+| non | Cliquetis, éthanol (flex) | La v0.4 n'a pas d'étage cliquetis ; SP98 sans éthanol | `knock_mode`, `flexEnabled` | — |
+
 ## 1. Indispensables pour régler
 
 | # | Pièce | Pourquoi | Référence proposée | Lien / source | Statut |
