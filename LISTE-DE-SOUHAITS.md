@@ -4,6 +4,24 @@ Créée le 2 décembre 2026. D16Y3 sous Speeduino v0.4 (firmware 202402). Règle
 
 Statut : 🛒 à acheter · 🔎 à vérifier avant d'acheter · ✅ en place / rien à acheter.
 
+## 0. Le jeu de capteurs Bosch (courbes publiées = calibrage exact)
+
+Demande du propriétaire (2/12/2026) : des sondes **toutes Bosch**, pour saisir dans TunerStudio les valeurs de la fiche constructeur au lieu de mesures approximatives.
+
+| Rôle | Capteur Bosch | Ce qui est sourcé | Montage sur le D16Y3 | Réglage Speeduino |
+|---|---|---|---|---|
+| **Mélange** | **LSU 4.9**, 0 258 017 025 | Large bande 5 fils, M18×1,5 ([fiche Bosch Motorsport LSU 4.9](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_69034379_Lambda_Sensor_LSU_4.9.pdf)) | Trou actuel de la sonde (M18×1,5) | Via un contrôleur 0-5 V ; tout Bosch : **Lambdatronic LT4** |
+| **Eau** | **NTC M12**, 0 280 130 026 | M12×1,5, clé de 19, −40 à 130 °C, **2,5 kΩ ±5 % à 20 °C** ([fiche Bosch Motorsport NTC M12](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_70101387_Temperature_Sensor_NTC_M12.pdf)) | **Même filetage que la sonde Honda 37870-PJ7-003 (M12×1,5)** selon des revendeurs ([NRF](https://webshop.nrf.eu/honda-9103-7947-11557-10729.html)) : remplacement direct ; connecteur Bosch 2 voies à prévoir | 3 points pris dans la fiche Bosch (le préréglage « Saab (Bosch) » de Speeduino est proche, hypothèse) |
+| **Pression d'admission + air** | **PST 1** (capteur combiné pression + température, « TMAP »), 0 261 230 333 | 0,1 à 1,15 bar, −40 à 130 °C ([fiche Bosch Motorsport PST 1 / PST 3](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_70513419_Pressure_Sensor_Combined_PST_1/PST_3.pdf)) | Sur le collecteur d'admission : **embase ou adaptateur à prévoir** (fixation à bride) | MAP : `mapMin`/`mapMax` d'après la fiche ; air : 3 points de la fiche. Remplace le MPX4250 de la carte **et** la sonde d'air figée à 15 °C |
+| **Pression d'essence** (plus tard) | **PST-F 1** | Fiche dans `fiches-techniques/carburant/` | Sur la rampe | Entrée analogique libre à trouver |
+
+**Restent d'origine** (pas besoin de Bosch, ils se calibrent par mesure ou ne demandent pas de courbe) : capteur de papillon Honda (calibré par TunerStudio), capteurs Hall de came du kit Honed, électrovanne et injecteurs Honda.
+
+**À vérifier avant d'acheter**
+- Le connecteur et la rondelle d'étanchéité de la NTC M12 ; la longueur de la tige dans le boîtier de thermostat.
+- L'emplacement et l'adaptateur du PST 1 sur le collecteur ; si ce n'est pas possible, garder le MPX4250 de la carte pour la pression et chercher une sonde d'air Bosch filetée.
+- Les numéros relevés sur les pièces reçues (des variantes 0 281 / 0 261 existent pour les capteurs combinés).
+
 ## 1. Indispensables pour régler
 
 | # | Pièce | Pourquoi | Référence proposée | Lien / source | Statut |
@@ -25,10 +43,10 @@ Statut : 🛒 à acheter · 🔎 à vérifier avant d'acheter · ✅ en place / 
 
 | # | Capteur | État connu | Si à remplacer | Statut |
 |---|---|---|---|---|
-| 6 | **Température d'air** | Figée à 15 °C dans tous les journaux ; 2,9 kΩ vers 20 °C mesurés le 25/11 (la sonde répond) : piste du câblage ou de la calibration d'abord | Origine Honda 37880-P05-A00 | 🔎 |
+| 6 | **Température d'air** | Figée à 15 °C dans tous les journaux ; 2,9 kΩ vers 20 °C mesurés le 25/11 (la sonde répond) : piste du câblage ou de la calibration d'abord | Bosch **PST 1** (section 0) ; origine Honda 37880-P05-A00 | 🔎 |
 | 7 | **Thermocontact de ventilateur** | Seule commande du ventilateur tant que la sortie Speeduino est en panne ; fermé au-dessus de 93 °C (manuel 23-112) : test à l'ohmmètre dans l'eau chaude | Référence d'origine à relever sur la pièce | 🔎 |
 | 8 | Capteur MAP | ✅ Résolu : capteur **MPX4250AP de la carte** (1,8 V à l'arrêt, durite raccordée). Le Denso 079800-3000 de la voiture est hors service | — | ✅ |
-| 9 | Sonde d'eau | ✅ Répond (3,1 kΩ vers 17 °C) ; calibration à 3 points à faire | — | ✅ |
+| 9 | Sonde d'eau | Répond (3,1 kΩ vers 17 °C), mais courbe Honda non publiée | Bosch **NTC M12** 0 280 130 026 (section 0) | 🛒 |
 | 10 | Injecteurs, électrovanne de ralenti | ✅ 12 Ω et 11,3 Ω, fonctionnent | — | ✅ |
 
 ## 4. Outils de mesure
@@ -49,6 +67,7 @@ Statut : 🛒 à acheter · 🔎 à vérifier avant d'acheter · ✅ en place / 
 
 ## Ordre d'achat conseillé
 
-1. Sonde Bosch LSU 4.9 + contrôleur 0-5 V (1, 2).
+1. Sonde Bosch LSU 4.9 + contrôleur 0-5 V (1, 2), et la sonde d'eau Bosch NTC M12 (remplacement direct).
 2. ULN2003 (4), et la carte (3) seulement si le plan n° 3 la condamne.
 3. Manomètre, rallonge de bougie, thermomètre infrarouge (11 à 13).
+4. Bosch PST 1 une fois son montage sur le collecteur trouvé.
