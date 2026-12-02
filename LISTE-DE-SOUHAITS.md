@@ -22,6 +22,15 @@ Demande du propriétaire (2/12/2026) : des sondes **toutes Bosch**, pour saisir 
 - L'emplacement et l'adaptateur du PST 1 sur le collecteur ; si ce n'est pas possible, garder le MPX4250 de la carte pour la pression et chercher une sonde d'air Bosch filetée.
 - Les numéros relevés sur les pièces reçues (des variantes 0 281 / 0 261 existent pour les capteurs combinés).
 
+### Autres MAP Bosch envisagés, et le MAF (2/12/2026)
+
+| Pièce | Ce qui est sourcé | Verdict pour un D16Y3 atmosphérique |
+|---|---|---|
+| **0 261 230 302** (TMAP pression + air) | 0,2-2,5 bar (20-250 kPa), sortie 5 V ratiométrique, −40 à 130 °C ; 0,4 V à 20 kPa, 4,65 V à 250 kPa (un seul revendeur) ([Xtra Motorsport](https://xtramotorsport.com/product/bosch-combined-pressure-sensor-250kpa/)) | Même plage que le MPX4250 de la carte : pas de gain sur la pression, seulement la sonde d'air en plus. Intéressant **si un turbo est prévu** (le revendeur le donne jusqu'à ≈ 1,5 bar de pression de suralimentation). Calcul pour TunerStudio (hypothèse, d'après ces 2 points) : ≈ −2 kPa à 0 V, ≈ 269 kPa à 5 V |
+| **0 261 230 247** | Revendeurs : capteur de pression d'admission Porsche (911, Boxster, Cayenne…). **Plage et courbe non trouvées** ([stockwiseauto](https://stockwiseauto.com/bosch-0261230247-manifold-absolute-pressure-sensor)) | Écarté : sans courbe publiée, on perd l'intérêt du calibrage exact |
+| **PST 1, 0 261 230 333** | 0,1-1,15 bar (fiche Bosch Motorsport) | **Le meilleur pour un atmosphérique** : toute la plage utile, deux fois plus fine que 20-250 kPa |
+| **MAF (débitmètre)** | `speeduino.ini` 202402 : sources de charge possibles **MAP, TPS, IMAP/EMAP** seulement ; aucun réglage MAF | **Inutilisable** pour doser avec ce firmware |
+
 ## 0 bis. Capteurs en plus que la carte sait lire (firmware 202402)
 
 Entrées déjà prises sur la v0.4 : A0 air, A1 eau, A2 papillon, A3 MAP, A4 batterie, A5 baromètre (par JP11), A8 lambda. Libres sur l'Arduino Mega : A6, A7, A9 à A15 (A9 et A10 sortis sur le petit connecteur de la carte, à côté de « VSS » et « D21 », photo du 26/11). Réglages vérifiés dans `speeduino.ini` 202402.
