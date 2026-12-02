@@ -164,6 +164,17 @@ Le propriétaire prévoit d’installer plus tard une sonde plus récente. La la
 
 - [Lambda 1995 automatique](https://www.parts-honda.uk/honda-cars/CIVIC/1995/16ILS/ENGINE/EXHAUST-MANIFOLD-SOHC-/17ST301/E__0400/1/18196) ; [lambda 1996 manuelle](https://www.honda-car-parts.com/honda-cars/CIVIC/1996/16ILS/ENGINE/EXHAUST-MANIFOLD-SOHC-/17ST301/E__0400/1/18290).
 
+### Large bande : choix proposé (2/12/2026)
+
+| Élément | Choix | Source | Fiabilité |
+|---|---|---|---|
+| Sonde | **Bosch LSU 4.9, réf. 0 258 017 025** (5 fils), filetage M18×1,5 comme la sonde actuelle → se visse dans le trou existant | [Amazon.fr, sonde Bosch](https://www.amazon.fr/Bosch-0258017025-258017025-Sonde-doxygne/dp/B00BL6M5T6) | revendeur |
+| Contrôleur | **AEM 30-0300 X-Series** (jauge 52 mm + contrôleur), livré avec une LSU 4.9 ; sorties **0-5 V**, RS232, CAN | [Amazon.com](https://www.amazon.com/AEM-30-0300-X-Series-Wideband-Controller/dp/B0184TSI84) ; [Wiring Specialties](https://www.wiringspecialties.com/aem-x-series-wideband-afr-sensor-controller/) | revendeurs |
+| Échelle 0-5 V essence | 8,5:1 à 18,0:1 AFR (à confirmer dans la notice AEM) | [Vivid Racing](https://www.vividracing.com/-p-152718974.html) | revendeur |
+| Branchement | 12 V après contact avec fusible ; masse au même point que la carte ; sortie 0-5 V → entrée O2 de la carte (IDC 21, Arduino A8) ; masse analogique → masse capteurs de la carte | — | règle générale |
+| TunerStudio | `egoType` = Wide Band ; Tools → Calibrate AFR Sensor : préréglage AEM ou « linéaire » avec les deux points de la notice | `speeduino.ini` 202402 (`egoType`, `std_ms2geno2`) | code officiel |
+| Prudence | Contrefaçons signalées sur des kits AEM vendus en ligne : acheter chez un vendeur reconnu, vérifier la marque Bosch gravée sur la sonde | avis eBay cité par la recherche | témoignage isolé |
+
 ### Variantes lambda explicitement listées par Denso
 
 Le [catalogue officiel Denso 2024, page imprimée 66](https://assets.denso-am.eu/production/attachments/DENSO-Lambda-Sensors-Product-Catalogue-2024.pdf) comporte les lignes suivantes pour le **D16Y3**. Ce sont des références de remplacement Denso, pas des numéros de pièces Honda d’origine.
