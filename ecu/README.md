@@ -1,10 +1,10 @@
 # ECU · Honda Civic EJ9 / D16Y3
 
-Développer un calculateur par étapes en gardant la possibilité de revenir au montage précédent. Le premier résultat attendu est une courbe de tension vérifiable sur ordinateur.
+Concevoir un calculateur autonome pour le D16Y3. Valider ses mesures avec des instruments indépendants et son logiciel avec des signaux simulés dont on connaît les résultats attendus. Le premier résultat attendu est une courbe de tension vérifiable sur ordinateur.
 
 **Commencer ici → [01 · Simuler le capteur de papillon dans KiCad](01-tps.md)**
 
-[![Plan du projet ECU. Après le TPS, avancer en parallèle sur les capteurs et la synchronisation, puis comparer, tester et transférer les fonctions.](plan.svg)](plan.svg)
+[![Plan du projet ECU. Après le TPS, avancer en parallèle sur les capteurs et la synchronisation, puis valider les calculs, les sorties et le système complet.](plan.svg)](plan.svg)
 
 ## Suivi du projet
 
@@ -12,22 +12,19 @@ Les colonnes A et B du dessin peuvent avancer en parallèle. Terminer les deux a
 
 - [ ] **01 · Entrée TPS** — Archiver les cinq points de tension et la réponse à un échelon de la [fiche KiCad](01-tps.md).
 - [ ] **02A · Acquisition sur table** — Sur alimentation de laboratoire limitée en courant, vérifier la plage de l’ADC et les protections. Comparer les relevés ESP32 au multimètre sur cinq points. Documenter l’écart maximal et la tolérance retenue.
-- [ ] **02B · Simulateur moteur** — Identifier le montage Honed HDP40 effectivement installé. Documenter les fronts, niveaux et rapports de phase. Reproduire sur banc les signaux de position au démarrage, au ralenti et en accélération. Conserver une capture de référence.
-- [ ] **03A · Alimentation et capteurs** — Vérifier sur banc le comportement à la mise sous tension, en sous-tension et au redémarrage. Étalonner MAP, CLT et IAT. Vérifier la détection d’une entrée débranchée. Avant tout essai véhicule, résoudre les écarts de masse et de tension décrits dans le [diagnostic Speeduino](../A-FAIRE.md).
+- [ ] **02B · Simulateur moteur** — Identifier les capteurs de position retenus et le motif des roues cibles. Documenter les fronts, niveaux et rapports de phase. Reproduire sur banc les signaux de position au démarrage, au ralenti et en accélération. Conserver une capture de référence.
+- [ ] **03A · Alimentation et capteurs** — Vérifier sur banc le comportement à la mise sous tension, en sous-tension et au redémarrage. Étalonner MAP, CLT et IAT. Vérifier la détection d’une entrée débranchée. Vérifier les masses et les tensions au multimètre sous charge.
 - [ ] **03B · Synchronisation** — Comparer régime et phase calculés à ceux du simulateur. Supprimer un front puis le signal complet. Vérifier que les commandes simulées s’arrêtent et restent inhibées jusqu’au retour d’une synchronisation valide.
-- [ ] **04 · Observation seule** — Une fois le véhicule apte aux essais, enregistrer les mêmes événements sur les deux calculateurs. Vérifier que les entrées de mesure ne perturbent pas le Speeduino. Comparer régime, phase, TPS, MAP et durée d’injection. Expliquer les écarts avant de poursuivre. Laisser les sorties du prototype physiquement déconnectées du faisceau.
+- [ ] **04 · Calcul moteur en simulation** — Construire des cas de test sur 720° avec régime, phase et charge connus. Calculer à la main les instants et durées attendus à partir de consignes fictives, puis comparer au journal du firmware. Vérifier l’ordre des événements, le passage de 720° à 0° et l’absence de commande sans synchronisation.
 - [ ] **05 · Sorties sur banc** — Tester le SPI du MC33810 avec OUTEN maintenu haut, puis les impulsions sur charges fictives. Vérifier séparément l’interface des bobines NGK U5014 avant de choisir l’étage d’allumage. Capturer les coupures lors d’un blocage logiciel, d’une perte de synchronisation et d’une remise sous tension. Vérifier la coupure matérielle indépendante.
-- [ ] **06 · Transfert progressif** — Commencer par un auxiliaire non critique. Pour chaque fonction, documenter son essai, son critère d’arrêt et la procédure de retour arrière. Avant injection ou allumage, faire valider les protections et le comportement sur banc moteur. Un seul calculateur commande chaque actionneur à la fois.
+- [ ] **06 · Intégration et essais moteur** — Rejouer les scénarios avec le calculateur complet sur simulateur et charges fictives. Comparer les sorties à l’oscilloscope aux prévisions de l’étape 04. Documenter les anomalies, les critères d’arrêt et la coupure d’urgence. Valider ces protections avant tout essai sur banc moteur.
 
-## Repères du montage
+## Choix techniques à confirmer
 
-Le dépôt indique un Speeduino v0.4, firmware 202402, des injecteurs mesurés à 12 Ω et un capteur MAP MPX4250AP sur la carte. Confirmer le montage avant de figer les connecteurs. Les valeurs du Speeduino servent de comparaison et doivent être recoupées avec un instrument indépendant en cas de doute.
-
-| Besoin | Document |
+| Élément | Décision à documenter |
 |---|---|
-| Vérifier le matériel installé | [Fiches techniques](../fiches-techniques/README.md) |
-| Retrouver les essais et cartographies | [Historique moteur](../cartographies/README.md) |
-| Distinguer les achats envisagés du matériel monté | [Liste de souhaits](../LISTE-DE-SOUHAITS.md) |
-| Étudier la future commande des injecteurs | [Fiche NXP MC33810](https://www.nxp.com/docs/en/data-sheet/MC33810.pdf) |
+| ESP32 | Utilisé pour le prototype d’acquisition. Choisir le processeur final selon les besoins en entrées, en temporisateurs et en précision. |
+| Capteurs moteur | Relever sur le D16Y3 les références, les plages utiles et le brochage. Prévoir une mesure MAP propre au calculateur. |
+| Injection et allumage | Vérifier les injecteurs et le type de commande des bobines avant de retenir le [MC33810](https://www.nxp.com/docs/en/data-sheet/MC33810.pdf) et ses étages externes. |
 
-Le PDM, le contrôleur lambda maison et le choix définitif du microcontrôleur peuvent attendre. Pour reprendre après une pause, ouvrir la première étape non cochée et relire le dernier résultat archivé.
+Le PDM et le contrôleur lambda maison restent des projets distincts. Pour reprendre après une pause, ouvrir la première étape non cochée et relire le dernier résultat archivé.
