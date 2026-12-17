@@ -1,45 +1,52 @@
-# ECU · Honda D16Y3 puis J32A3
+# ECU autonome · Honda D16Y3
 
-Concevoir un calculateur autonome pour le D16Y3 de la Civic EJ9, extensible au V6 J32A3. La compatibilité avec le J32A3 reste à valider. Valider ses mesures avec des instruments indépendants et son logiciel avec des signaux simulés dont on connaît les résultats attendus. Le premier résultat attendu est une courbe de tension vérifiable sur ordinateur.
+Optimiser le calculateur pour un montage précis de la Civic EJ9. Une autre personne doit pouvoir reconstruire le banc, charger la même version du logiciel et retrouver les mesures dans les tolérances prévues.
 
-**Commencer ici → [01 · Simuler le capteur de papillon dans KiCad](01-tps.md)**
+**Première séance** — Identifier le TPS, documenter son connecteur et réaliser la [simulation KiCad](01-tps.md). Le modèle idéal permet de commencer avant la réception des autres capteurs.
 
-[![Plan du projet ECU. Après le TPS, avancer en parallèle sur les capteurs et la synchronisation, puis valider les calculs, les sorties et le système complet.](plan.svg)](plan.svg)
+[![Plan de validation du montage D16Y3, de la mesure des capteurs aux essais moteur puis à l’étude du J32A3.](plan.svg)](plan.svg)
 
-## Deux moteurs, un logiciel commun
+## Montage de référence à établir
 
-| Profil | Étape | Injection séquentielle envisagée | Allumage individuel envisagé |
-|---|---|---|---|
-| D16Y3 | Premier prototype | 4 voies | 4 commandes |
-| J32A3 | Extension future | 6 voies | 6 commandes |
+Ces références sont des pistes à vérifier sur les pièces. Une référence seule ne valide ni le brochage ni la calibration.
 
-**Avant de choisir le microcontrôleur et de router la carte**, réserver les ressources pour six injecteurs et six commandes d’allumage. Vérifier les broches, les temporisateurs, les interfaces de diagnostic, les connecteurs et la dissipation. Les voies supplémentaires peuvent rester non équipées sur le premier prototype.
+| Fonction envisagée | Référence à vérifier | Donnée à obtenir avant de figer le schéma |
+|---|---|---|
+| Position du papillon | Corps Honda 16400-P1G-E01 identifié visuellement | Identifier le TPS lui-même, ses bornes et sa plage réelle de butée à butée |
+| Température | 0 280 130 026 | Affectation de chaque exemplaire, courbe résistance/température et dispersion entre sondes |
+| Pression d’admission | 0 261 230 333 | Grandeur mesurée, plage, alimentation, loi de sortie et éventuelle deuxième fonction |
+| Pression d’huile envisagée | 0 261 544 01F | Confirmer le fluide compatible, la plage et le type de pression avant de retenir cette affectation |
+| Lambda | 0 258 017 025 | Référence du contrôleur compatible, interface vers l’ECU et indication de mesure valide |
+| Position moteur | Montage de distribution à relever | Repère physique du PMH, cible, fronts de référence, niveaux et phase sur 720° |
 
-Le [MC33810 de NXP](https://www.nxp.com/products/MC33810) offre quatre sorties d’injection et quatre prédrivers. Pour le V6, comparer deux circuits avec sélections SPI distinctes à une extension dédiée aux deux cylindres supplémentaires. Le choix dépend notamment de l’interface des bobines.
+## Fiche à remplir pour chaque essai
 
-- [ ] **Logiciel** — Définir pour chaque moteur le nombre de cylindres, l’ordre d’allumage, les repères vilebrequin et arbres à cames, les affectations des sorties et les calibrations. Inhiber les sorties si le profil est invalide.
-- [ ] **Essai commun** — Simuler un cycle de 720° avec une injection et un allumage par cylindre. Vérifier 4 puis 6 événements de chaque type, leurs angles et l’absence d’impulsions sur les voies inutilisées. Rejouer le test D16Y3 après chaque évolution du profil V6.
-- [ ] **Avant le montage J32A3** — Identifier l’année et le véhicule donneur. Confirmer le faisceau, les capteurs de position, les bobines, les injecteurs et les commandes VTEC. Si le papillon motorisé est conservé, prévoir une étude de sécurité et une validation spécifiques. La simulation TPS de l’étape 01 couvre uniquement la mesure de position.
+Copier ce tableau dans le dossier du montage. Joindre le schéma, les données brutes et les captures. Conserver le même stimulus et modifier un seul paramètre à la fois.
+
+| Élément | À renseigner |
+|---|---|
+| Identification | Date, essai, référence gravée, exemplaire, révision du PCB, commit du logiciel et calibration |
+| Montage | Photo, connecteur vu côté broches, affectations, faisceau, points de masse, alimentation réellement mesurée |
+| Conditions | Instrument de référence et précision, température, stimulus, fréquence d’échantillonnage, filtre |
+| Critère fixé avant essai | Plage, erreur maximale, bruit et retard acceptables, comportement attendu en défaut |
+| Résultats | Valeur de référence, signal brut, mesure convertie, écart, répétition après remise sous tension puis remontage |
+| Décision | Conforme ou à reprendre, lien vers les fichiers, modification à tester ensuite |
+
+**Exemple TPS** — Comparer la tension au multimètre à la valeur reconstruite par l’ADC aux deux butées et à trois positions intermédiaires. Refaire le trajet en sens inverse. Mesurer ensuite le bruit à position fixe et le retard sur un échelon. Comparer les filtres à partir du même signal enregistré.
 
 ## Suivi du projet
 
 Les colonnes A et B du dessin peuvent avancer en parallèle. Terminer les deux avant l’étape 04. Pour chaque ligne validée, cocher la case en modifiant ce fichier et ajouter le lien vers la mesure, la capture ou le journal correspondant.
 
-- [ ] **01 · Entrée TPS** — Archiver les cinq points de tension et la réponse à un échelon de la [fiche KiCad](01-tps.md).
+- [ ] **01 · Montage et TPS** — Compléter la fiche du TPS. Archiver les cinq points de tension et la réponse à un échelon de la [fiche KiCad](01-tps.md).
 - [ ] **02A · Acquisition sur table** — Sur alimentation de laboratoire limitée en courant, vérifier la plage de l’ADC et les protections. Comparer les relevés ESP32 au multimètre sur cinq points. Documenter l’écart maximal et la tolérance retenue.
 - [ ] **02B · Simulateur moteur** — Identifier les capteurs de position retenus et le motif des roues cibles. Documenter les fronts, niveaux et rapports de phase. Reproduire sur banc les signaux de position au démarrage, au ralenti et en accélération. Conserver une capture de référence.
 - [ ] **03A · Alimentation et capteurs** — Vérifier sur banc le comportement à la mise sous tension, en sous-tension et au redémarrage. Étalonner MAP, CLT et IAT. Vérifier la détection d’une entrée débranchée. Vérifier les masses et les tensions au multimètre sous charge.
 - [ ] **03B · Synchronisation** — Comparer régime et phase calculés à ceux du simulateur. Supprimer un front puis le signal complet. Vérifier que les commandes simulées s’arrêtent et restent inhibées jusqu’au retour d’une synchronisation valide.
 - [ ] **04 · Calcul moteur en simulation** — Construire des cas de test sur 720° avec régime, phase et charge connus. Calculer à la main les instants et durées attendus à partir de consignes fictives, puis comparer au journal du firmware. Vérifier l’ordre des événements, le passage de 720° à 0° et l’absence de commande sans synchronisation.
-- [ ] **05 · Sorties sur banc** — Tester le SPI du MC33810 avec OUTEN maintenu haut, puis les impulsions sur charges fictives. Vérifier séparément l’interface des bobines retenues pour chaque moteur avant de choisir l’étage d’allumage. Capturer les coupures lors d’un blocage logiciel, d’une perte de synchronisation et d’une remise sous tension. Vérifier la coupure matérielle indépendante.
+- [ ] **05 · Sorties sur banc** — Si le [MC33810](https://www.nxp.com/docs/en/data-sheet/MC33810.pdf) est retenu, tester son SPI avec OUTEN maintenu haut, puis les impulsions sur charges fictives. Vérifier séparément l’interface des bobines retenues pour le D16Y3 avant de choisir l’étage d’allumage. Capturer les coupures lors d’un blocage logiciel, d’une perte de synchronisation et d’une remise sous tension. Vérifier la coupure matérielle indépendante.
 - [ ] **06 · Intégration et essais moteur** — Rejouer les scénarios avec le calculateur complet sur simulateur et charges fictives. Comparer les sorties à l’oscilloscope aux prévisions de l’étape 04. Documenter les anomalies, les critères d’arrêt et la coupure d’urgence. Valider ces protections avant tout essai sur banc moteur.
 
-## Choix techniques à confirmer
+## Évolution vers le J32A3
 
-| Élément | Décision à documenter |
-|---|---|
-| ESP32 | Utilisé pour le prototype d’acquisition. Choisir le processeur final selon les besoins en entrées, en temporisateurs et en précision. |
-| Capteurs moteur | Relever pour chaque moteur les références, les plages utiles et le brochage. Prévoir une mesure MAP propre au calculateur. |
-| Injection et allumage | Vérifier les injecteurs et le type de commande des bobines avant de retenir le [MC33810](https://www.nxp.com/docs/en/data-sheet/MC33810.pdf) et ses étages externes. |
-
-Le PDM et le contrôleur lambda maison restent des projets distincts. Pour reprendre après une pause, ouvrir la première étape non cochée et relire le dernier résultat archivé.
+Le J32A3 reste la deuxième cible. Établir sa propre nomenclature, son faisceau et ses enregistrements de référence. Réutiliser les circuits dont les mesures prouvent la compatibilité. Décider ensuite si le V6 demande une extension ou une nouvelle révision du PCB. La première carte D16Y3 ne requiert ni deuxième MC33810 ni sorties supplémentaires réservées au V6.
