@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MC33810
+D Automotive Engine Control IC -40 C to 125 C  100 mJ 2.0 A 6.0 MHz
+K
+F https://www.nxp.com/docs/en/data-sheet/MC33810.pdf
+$ENDCMP
+#
+#End Doc Library

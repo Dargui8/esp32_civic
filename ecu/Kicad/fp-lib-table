@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MC33810")(type "Legacy")(uri "${KIPRJMOD}/Libs/Footprints/MC33810.mod")(options "")(descr ""))
+)
