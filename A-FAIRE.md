@@ -33,8 +33,8 @@ Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n
 ### Étape 2 — Assemblage
 1. Souder les **4 transistors**, dans le même sens que sur la n° 1 ; les fixer au boîtier comme sur la n° 1.
 2. Souder les **barrettes de l'Arduino**.
-3. **MPX4250** soudé (méplat vers le haut, comme marqué sur la carte), puis **JP11 ponté 2-1**.
-4. **JP7 ponté** (ventilateur).
+3. **MPX4250** soudé (méplat vers le haut, comme marqué sur la carte), **JP11 est déjà fermé en 1-2 d'origine** (MAP intégré → A3) : pas d'étain. Si le PST 1 est monté un jour avec le MPX4250 en place, **couper** JP11 entre 1 et 2, sinon les deux capteurs sont reliés ensemble.
+4. **JP6 à JP10 : ne rien souder.** Ils sont déjà fermés d'origine (continuité mesurée par le propriétaire le 22/12, symbole « ponté » du schéma v0.4, feuille 5).
 5. Cavaliers **JP1, JP2/JP3, JP4/JP5** comme sur les photos de la n° 1.
 6. **Fil de l'électrovanne** jusqu'à la broche 37, comme le fil jaune de la n° 1.
 
@@ -115,8 +115,8 @@ Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n
 | À reprendre sur la nouvelle carte | Comment |
 |---|---|
 | Arduino | Le nouveau, firmware 202402 déjà dessus |
-| Capteur MAP intégré | Pont **JP11 2-1**, durite du collecteur, préréglage « MPX4250A » |
-| Ventilateur | Pont **JP7**, fil vert sur la broche 15 → fil GRN |
+| Capteur MAP intégré | **JP11** déjà fermé en 1-2 d'origine, durite du collecteur, préréglage « MPX4250A » |
+| Ventilateur | **JP7** déjà fermé d'origine, fil vert sur la broche 15 → fil GRN |
 | Électrovanne de ralenti | Fil jaune sur la broche **37**, que l'adaptateur ne fait pas passer |
 | Cavaliers de conditionnement | **JP4, JP5** (Primary / Secondary, réglage des pull-ups) dans la même position que sur l'ancienne carte : photo de l'ancienne avant le démontage |
 | Masse | Celle de l'étape 2 |
@@ -185,7 +185,7 @@ Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n
 
 ### Ce que montrent les photos (25/11)
 
-- **Pastilles JP6 à JP10** (dessous de la carte) : **ouvertes**. Les sorties ventilateur (JP7) et compte-tours (JP9) n'arrivent pas au connecteur : c'est pourquoi le ventilateur n'a jamais démarré sur commande du Speeduino.
+- **Pastilles JP6 à JP10** (dessous de la carte) : **fermées d'origine**. *Corrigé le 22/12 : elles avaient été notées « ouvertes » par erreur.* Le ventilateur ne démarrait pas parce que la broche 15 n'était pas câblée, puis à cause de la sortie 47 de l'Arduino et de la sortie O5 de l'ULN2003.
 - **Capteur MAP MPX4250AP soudé sur la carte**, en plus du Denso de la voiture. A3 lit 0,77 V moteur arrêté : ni ≈ 2,9 V (Denso), ni ≈ 1,8 V (MPX4250A, formule NXP citée dans `speeduino.ini`). Le **cavalier JP11** choisit le capteur qui va sur A3.
 - **Lambda à 1 fil**, non chauffée : signal seulement très chaude, masse par l'échappement.
 - Un **fil jaune** soudé sur la carte : rôle à identifier.

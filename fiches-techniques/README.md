@@ -25,7 +25,7 @@ Ce qui manque est marqué **à ajouter**. Pour déposer un fichier : sur GitHub,
 | Ralenti | Pas de vanne de ralenti pilotée par la carte |
 | Pompe à essence | Neuve, achetée sur Autodoc d'après le numéro de châssis, caractéristiques d'origine |
 | Faisceau moteur | Neuf, fait par le propriétaire ; bobines reliées directement au Speeduino, plus de distributeur |
-| Carte Speeduino (photos du 25/11) | Capteur **MPX4250AP soudé sur la carte** (en plus du MAP Denso) ; cavalier JP11 = choix du capteur sur A3. Pastilles à souder **JP6 à JP10 ouvertes** (Flex, ventilateur, pompe, compte-tours, launch) : ces sorties n'arrivent pas à l'IDC. Un fil jaune soudé, rôle à identifier |
+| Carte Speeduino (photos du 25/11) | Capteur **MPX4250AP soudé sur la carte** (en plus du MAP Denso) ; cavalier JP11 = choix du capteur sur A3. Pastilles **JP6 à JP10 fermées d'origine** (Flex, ventilateur, pompe, compte-tours, launch → IDC 14 à 18 ; corrigé le 22/12, notées ouvertes par erreur) : à couper seulement pour libérer une broche. JP11 fermé en 1-2 d'origine. Un fil jaune soudé, rôle à identifier |
 
 ## Documents
 
