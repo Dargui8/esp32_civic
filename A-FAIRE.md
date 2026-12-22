@@ -4,6 +4,31 @@ Pièces et capteurs à acheter : `LISTE-DE-SOUHAITS.md`.
 
 Dernière mise à jour : 26 novembre 2026 (plan n° 3 : carte à changer ou pas). Les constats et leurs sources sont dans `cartographies/README.md` (essais, journaux) et `fiches-techniques/README.md` (pièces, recherches).
 
+## Carte n° 2 (v0.4.3d en stock, photos du 22/12/2026)
+
+Relevé sur les photos (à confirmer à l'œil) : même révision que la carte montée (v0.4.3d).
+
+| Élément | Carte montée (n° 1) | Carte n° 2 | À faire sur la n° 2 |
+|---|---|---|---|
+| 4 transistors d'injecteurs (boîtier TO-220, marqués « P62NS04Z » sur la n° 1) | Présents | **Absents** | 4 neufs, même marquage (ne pas reprendre ceux de la n° 1, peut-être abîmés) |
+| Capteur MAP MPX4250AP | Présent, fonctionne (1,8 V) | **Absent** | Le dessouder de la n° 1, ou en acheter un ; inutile si le Bosch PST 1 est monté |
+| Connecteurs de l'Arduino (barrettes mâles) | Soudés | **Non soudés** | À souder |
+| Cavaliers JP1 (tension d'allumage), JP2/JP3 (DIRECT/TSC), JP4/JP5 (pull-ups) | En place | **Pas de cavalier** | Même position que sur la n° 1 (photo de la n° 1 avant démontage) |
+| Pont JP7 (ventilateur) | Ponté | Ouvert | Ponter |
+| Pont JP11 (MAP intégré) | Ponté (à gauche, près du transistor du bas) | Ouvert | Ponter 2-1 si le MPX4250 est monté |
+| Fil de l'électrovanne (broche 37) | Fil jaune ajouté | — | Refaire |
+| ULN2003, TC4424 ×2, IRLD024 ×2, régulateur 7805, protections SP721 | Présents (sortie 5 de l'ULN2003 morte) | **Présents, neufs** | — |
+
+### Essais au banc avant la voiture
+
+1. Hors tension : pas de court-circuit 12 V ↔ masse ni 5 V ↔ masse.
+2. 12 V d'une alimentation limitée en courant, sans Arduino : 5 V en sortie du régulateur.
+3. Avec l'Arduino (firmware 202402, tune et calibrations rechargés) : TunerStudio se connecte.
+4. **Sorties** : une lampe témoin (ou LED + résistance) sur chaque sortie, commande par le mode test de TunerStudio : injecteurs 1-4, bobines 1-4, électrovanne (37), ventilateur (15).
+5. **Entrées** : potentiomètre sur le papillon, résistances fixes sur eau et air, MAP à l'air libre, tension batterie juste.
+6. Régime : capteurs Hall branchés et moteur tourné à la main, ou simulateur de signaux sur un second Arduino.
+7. Montage sur la voiture avec la masse refaite (plan n° 3, étape 2).
+
 ## Plan n° 3 (26/11) — Carte Speeduino : la changer ou pas, et repartir propre
 
 ### Contexte
