@@ -34,6 +34,7 @@ Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n
 1. Souder les **4 transistors**, dans le même sens que sur la n° 1 ; les fixer au boîtier comme sur la n° 1.
 2. Souder les **barrettes de l'Arduino**.
 3. **MPX4250** soudé (méplat vers le haut, comme marqué sur la carte), **JP11 est déjà fermé en 1-2 d'origine** (MAP intégré → A3) : pas d'étain. Si le PST 1 est monté un jour avec le MPX4250 en place, **couper** JP11 entre 1 et 2, sinon les deux capteurs sont reliés ensemble.
+4. **JP12 (« RESET DSBL »)** : souder une barrette 2 broches. Cavalier **retiré** pour charger le firmware et pendant les essais au banc ; cavalier **posé** une fois la carte dans la voiture (évite que l'Arduino redémarre à la connexion USB ou sur un parasite ; schéma v0.4, feuille 4, « Reset Protection »).
 4. **JP6 à JP10 : ne rien souder.** Ils sont déjà fermés d'origine (continuité mesurée par le propriétaire le 22/12, symbole « ponté » du schéma v0.4, feuille 5).
 5. Cavaliers **JP1, JP2/JP3, JP4/JP5** comme sur les photos de la n° 1.
 6. **Fil de l'électrovanne** jusqu'à la broche 37, comme le fil jaune de la n° 1.
