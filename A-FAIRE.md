@@ -2,32 +2,68 @@
 
 Pièces et capteurs à acheter : `LISTE-DE-SOUHAITS.md`.
 
-Dernière mise à jour : 26 novembre 2026 (plan n° 3 : carte à changer ou pas). Les constats et leurs sources sont dans `cartographies/README.md` (essais, journaux) et `fiches-techniques/README.md` (pièces, recherches).
+Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n° 2). Les constats et leurs sources sont dans `cartographies/README.md` (essais, journaux) et `fiches-techniques/README.md` (pièces, recherches).
 
-## Carte n° 2 (v0.4.3d en stock, photos du 22/12/2026)
+## Plan n° 4 (22/12) — Repartir sur la carte Speeduino n° 2
 
-Relevé sur les photos (à confirmer à l'œil) : même révision que la carte montée (v0.4.3d).
+### Contexte
+- **Carte n° 1 (montée)** : abîmée depuis l'incident de masse du 25/11.
+  - La sortie ventilateur de l'ULN2003 est morte.
+  - Des injecteurs sont signalés « ouverts en permanence ».
+  - La tension batterie lue est instable (de 1,8 à 19,9 V).
+- **Carte n° 2 (en stock)** : même révision v0.4.3d, avec ses composants de commande neufs (ULN2003, TC4424, IRLD024, régulateur, protections). Il lui manque les **4 transistors d'injecteurs**, le **capteur MAP**, les **barrettes de l'Arduino** et les **cavaliers** (relevé sur les photos du 22/12).
+- **Objectif** : finir la carte n° 2, la **prouver au banc sortie par sortie**, puis la monter sur la voiture avec une masse propre. La n° 1 reste en réserve.
 
-| Élément | Carte montée (n° 1) | Carte n° 2 | À faire sur la n° 2 |
+### Étape 0 — Avant de toucher à quoi que ce soit (≈ 10 min)
+| # | Action | Pourquoi |
+|---|---|---|
+| 1 | **Photographier la carte n° 1** dessus et dessous : JP1, JP2/JP3, JP4/JP5, JP7, JP11, le fil jaune | Reproduire les mêmes réglages sur la n° 2 |
+| 2 | Noter la position de **JP1** (5 V ou 12 V vers les bobines) | C'est le réglage le plus important à recopier |
+| 3 | Dans TunerStudio, **sauvegarder le tune** et noter les calibrations (eau, air, lambda, MAP) | Elles ne sont pas toutes dans le tune |
+
+### Étape 1 — Pièces à réunir
+| Pièce | Quantité | Source |
+|---|---|---|
+| Transistors d'injecteurs, **même marquage que la n° 1 (« P62NS04Z »)** | 4 neufs | Ne pas reprendre ceux de la n° 1 |
+| Capteur MAP **MPX4250AP** | 1 | Dessoudé de la n° 1 (il fonctionne), ou neuf ; inutile si le Bosch PST 1 est monté |
+| Barrettes mâles pour l'Arduino | 1 jeu | — |
+| Cavaliers (2,54 mm) | 5 | JP1, JP2, JP3, JP4, JP5 |
+| Pâte thermique, vis et isolants | Comme sur la n° 1 | Montage des transistors sur le boîtier |
+
+### Étape 2 — Assemblage
+1. Souder les **4 transistors**, dans le même sens que sur la n° 1 ; les fixer au boîtier comme sur la n° 1.
+2. Souder les **barrettes de l'Arduino**.
+3. **MPX4250** soudé (méplat vers le haut, comme marqué sur la carte), puis **JP11 ponté 2-1**.
+4. **JP7 ponté** (ventilateur).
+5. Cavaliers **JP1, JP2/JP3, JP4/JP5** comme sur les photos de la n° 1.
+6. **Fil de l'électrovanne** jusqu'à la broche 37, comme le fil jaune de la n° 1.
+
+### Étape 3 — Essais au banc, carte hors voiture
+| # | Essai | Attendu | Sinon |
 |---|---|---|---|
-| 4 transistors d'injecteurs (boîtier TO-220, marqués « P62NS04Z » sur la n° 1) | Présents | **Absents** | 4 neufs, même marquage (ne pas reprendre ceux de la n° 1, peut-être abîmés) |
-| Capteur MAP MPX4250AP | Présent, fonctionne (1,8 V) | **Absent** | Le dessouder de la n° 1, ou en acheter un ; inutile si le Bosch PST 1 est monté |
-| Connecteurs de l'Arduino (barrettes mâles) | Soudés | **Non soudés** | À souder |
-| Cavaliers JP1 (tension d'allumage), JP2/JP3 (DIRECT/TSC), JP4/JP5 (pull-ups) | En place | **Pas de cavalier** | Même position que sur la n° 1 (photo de la n° 1 avant démontage) |
-| Pont JP7 (ventilateur) | Ponté | Ouvert | Ponter |
-| Pont JP11 (MAP intégré) | Ponté (à gauche, près du transistor du bas) | Ouvert | Ponter 2-1 si le MPX4250 est monté |
-| Fil de l'électrovanne (broche 37) | Fil jaune ajouté | — | Refaire |
-| ULN2003, TC4424 ×2, IRLD024 ×2, régulateur 7805, protections SP721 | Présents (sortie 5 de l'ULN2003 morte) | **Présents, neufs** | — |
+| 1 | Hors tension, ohmmètre : 12 V ↔ masse, 5 V ↔ masse | Pas de court-circuit | Chercher la soudure en cause avant d'alimenter |
+| 2 | 12 V d'une alimentation **limitée à ≈ 0,5 A**, sans Arduino : sortie du régulateur | ≈ 5,0 V | Régulateur ou soudure |
+| 3 | Arduino en place, USB : TunerStudio se connecte, firmware 202402 | Connexion | Recharger le firmware |
+| 4 | Charger le tune, réécrire les calibrations (eau, air, lambda), MAP « MPX4250A », `fanSP` 90 °C, Burn | Valeurs lues cohérentes | — |
+| 5 | **Entrées** : potentiomètre sur le papillon, résistance ≈ 2,5 kΩ sur eau et air, MAP à l'air libre, tension batterie | Papillon 0 → 100 %, ≈ 20 °C, ≈ 100 kPa, tension = celle du multimètre | Noter l'entrée fausse |
+| 6 | **Sorties** : lampe témoin 12 V (ou LED + résistance) sur chacune, commande par le mode test de TunerStudio | Chaque lampe s'allume **seulement** quand on la commande | Une lampe allumée en permanence = transistor ou soudure |
+|   | → injecteurs 1, 2, 3, 4 | | |
+|   | → bobines 1, 2, 3, 4 | | |
+|   | → électrovanne (37), ventilateur (15) | | |
+| 7 | **Régime** : capteurs Hall branchés (ou simulateur de signaux sur un second Arduino), moteur tourné à la main | Régime affiché, synchro | Vérifier JP2/JP3 et JP4/JP5 |
 
-### Essais au banc avant la voiture
-
-1. Hors tension : pas de court-circuit 12 V ↔ masse ni 5 V ↔ masse.
-2. 12 V d'une alimentation limitée en courant, sans Arduino : 5 V en sortie du régulateur.
-3. Avec l'Arduino (firmware 202402, tune et calibrations rechargés) : TunerStudio se connecte.
-4. **Sorties** : une lampe témoin (ou LED + résistance) sur chaque sortie, commande par le mode test de TunerStudio : injecteurs 1-4, bobines 1-4, électrovanne (37), ventilateur (15).
-5. **Entrées** : potentiomètre sur le papillon, résistances fixes sur eau et air, MAP à l'air libre, tension batterie juste.
-6. Régime : capteurs Hall branchés et moteur tourné à la main, ou simulateur de signaux sur un second Arduino.
-7. Montage sur la voiture avec la masse refaite (plan n° 3, étape 2).
+### Étape 4 — Montage sur la voiture
+1. **Masse** : fil court et épais de la borne GND de la carte au bloc moteur, plus le bloc au − batterie. Bobines, électrovanne et boîtier à fusibles à la masse **directement au bloc**.
+2. Moteur arrêté, **pompe coupée**, contact mis :
+   - fil de commande de chaque injecteur ≈ 12 V ;
+   - voyants INJECTORS éteints ;
+   - tension lue = multimètre.
+3. **Bougies** contrôlées ; si l'huile sent l'essence, la vidanger avant de démarrer.
+4. **Démarrage** avec la carto 6 et un journal :
+   - tension stable 13,5 à 14,5 V ;
+   - MAP qui baisse au ralenti ;
+   - aucun calage.
+5. M'envoyer le journal → reprise de la **séance 2** (calibrations à chaud, calage au stroboscope, lambda), puis la **carto 7**.
 
 ## Plan n° 3 (26/11) — Carte Speeduino : la changer ou pas, et repartir propre
 
