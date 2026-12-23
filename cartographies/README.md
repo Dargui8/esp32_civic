@@ -6,7 +6,7 @@
 | `2026-11-03-test-demarrage.msq` | Carto de test du 3 novembre 2026 : démarrage, ralenti et calage, **au garage**. Ne pas rouler avec. |
 | `2026-11-04-test-2-moins-riche.msq` | Carto de test 2 du 4 novembre 2026 : la même, **VE × 0,85 sauf la colonne 500 tr/min** (le lancement ne change pas). Motif : essence dans l'échappement après l'essai de 16 h 02, sans lambda pour mesurer. Au ralenti après l'enrichissement de démarrage : 8,5 ms au lieu de 9,7. Ne pas rouler avec. |
 | `2026-11-04-test-3-avance-table.msq` | Carto de test 3 du 4 novembre 2026 : la carto 2 avec **Fixed Angle sur Off** (avance de la table : environ 17° au ralenti, au lieu de 10° fixes) et **seuil de lancement (`crankRPM`) à 300 tr/min** au lieu de 400. Motif : journal de 19 h 29. Ne pas rouler avec. |
-| `2026-11-05-test-4-tout-en-un.msq` | Carto de test 4 du 5 novembre 2026 : la carto 3 avec **dwell réduit**, **ralenti en PWM Open loop** et **axes des tables jusqu'à 100 % de papillon**. Détail ci-dessous (« Carto 4 »). À charger seulement après la vérification au multimètre de l'électrovanne (`A-FAIRE.md` § 1). Ne pas rouler avec. |
+| `2026-11-05-test-4-tout-en-un.msq` | Carto de test 4 du 5 novembre 2026 : la carto 3 avec **dwell réduit**, **ralenti en PWM Open loop** et **axes des tables jusqu'à 100 % de papillon**. Détail ci-dessous (« Carto 4 »). À charger seulement après la vérification au multimètre de l'électrovanne (`HISTORIQUE-DIAGNOSTIC.md` § 1). Ne pas rouler avec. |
 | `2026-11-15-test-5-ralenti-chaud.msq` | Carto de test 5 du 15 novembre 2026 : la carto 4 avec la **courbe de l'électrovanne abaissée** et le **creux d'avance lissé**. Détail ci-dessous (« Carto 5 »). Ne pas rouler avec. |
 | `2026-11-15-test-6-ralenti-chaud-plus.msq` | Carto de test 6 du 15 novembre 2026 : la carto 5 avec la courbe de l'électrovanne **remontée de 3 points à partir de 53 °C** (53 / 66 / 79 / 94 / 107 / 117 °C : 43 / 42 / 39 / 38 / 36 / 36 %). Motif : ralenti chaud trop bas avec la carto 5 (journal du 15/11, 19 h 24). Ne pas rouler avec. |
 
@@ -99,11 +99,11 @@ Une fois chaud, rien ne change. Au lancement et pendant la mise en température,
 
 ### Protocole propre à la carto 4
 
-1. **Avant de la charger** : multimètre sur l'électrovanne (IDC 37 et 12 V contact mis, `A-FAIRE.md` § 1). Si IDC 37 va ailleurs, ne pas charger : le PWM piloterait autre chose.
+1. **Avant de la charger** : multimètre sur l'électrovanne (IDC 37 et 12 V contact mis, `HISTORIQUE-DIAGNOSTIC.md` § 1). Si IDC 37 va ailleurs, ne pas charger : le PWM piloterait autre chose.
 2. Même ordre de démarrage que d'habitude (USB débranché, pompe, contact, USB).
 3. **Ralenti chaud, pédale relâchée** : le régime doit monter par rapport à la carto 3. S'il baisse, passer le sens de la vanne (`iacPWMdir`, Idle Control) de Normal à **Reverse**.
 4. Ajuster la courbe « Idle - PWM Duty Cycle » à la température du moment pour viser ~800-900 tr/min chaud (valeur de départ, à affiner).
-5. **Calage au stroboscope** avec une rallonge de bougie (voir `A-FAIRE.md`), Fixed Angle à 10° le temps de la lecture, puis Off.
+5. **Calage au stroboscope** avec une rallonge de bougie (voir `HISTORIQUE-DIAGNOSTIC.md`), Fixed Angle à 10° le temps de la lecture, puis Off.
 6. Ne pas ouvrir en grand au-delà de 25 % de papillon sans lambda : les lignes hautes ne sont pas réglées.
 
 ## Résultats des essais
