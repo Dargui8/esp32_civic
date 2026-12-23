@@ -56,9 +56,9 @@ Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n
 #### Relevé au banc (23/12, sans Arduino, JP1 sur 5 V)
 
 - Les 4 transistors d'injecteurs sont neufs et soudés. Q3 : commande ↔ masse 101 kΩ, milieu ↔ masse 3,5 MΩ : bon. D7 luit faiblement au branchement, puis s'éteint.
-- **U2 (TC4424, bobines 1 et 2) à remplacer** : broche 2 ↔ masse 0 Ω (intermittent, 100 kΩ attendus, voie saine U2.4 correcte), et D1 (bobine 2) reste allumée 1 à 10 s au branchement, de plus en plus longtemps.
-- [ ] Retirer U2, puis mesurer entre les trous 2 et 3 : 100 kΩ = la puce était en cause ; 0 Ω = défaut sur la carte.
-- [ ] Souder un support DIP-8, monter une TC4424A neuve, vérifier que D1 et D2 restent éteintes au branchement.
+- [x] **Commande de la bobine 2 coupée** (R7 et R3 isolées de l'Arduino 38 et de U2.2) : l'entrée flottait, D1 restait allumée 1 à 10 s au branchement. **Réparé le 23/12** : 38 ↔ U2.2 = 1 kΩ, U2.2 ↔ masse = 100 kΩ. Le « 0 Ω » noté d'abord était un « 0L » (circuit ouvert) du multimètre.
+- [ ] U2 (TC4424) retirée pendant la recherche, probablement bonne : souder un support DIP-8 et monter une TC4424A neuve, encoche vers le bas ; D1 et D2 doivent rester éteintes au branchement.
+- [ ] Contrôler les autres commandes de la même façon, sans Arduino : broches 8, 9, 10, 11, 40, 50, 52 ↔ masse = 100 kΩ chacune.
 - [ ] **Aucune bobine branchée** avant que les 4 voyants IGN restent éteints au branchement.
 - [ ] Pas encore relevé : 5 V entre J1 et J6, tenue 2 minutes sous tension.
 
