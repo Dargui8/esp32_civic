@@ -35,7 +35,7 @@ Broches de la carte vérifiées sur le schéma v0.4 (numérotation 1-20 / 21-40 
 - Repartir du faisceau actuel pour relever ce qui marche : **les 4 fils de chaque bobine** (brochage NGK non trouvé en source) et les capteurs Hall. Photo et étiquette avant de débrancher.
 
 ## Étape 2 — Adaptateur v2 dans KiCad
-1. Choisir un connecteur étanche d'**au moins 35 voies**, embase coudée pour circuit imprimé, avec sa fiche, ses contacts et la pince adaptée. **C'est lui qui fixe le coût** : on compare les prix avant de dessiner.
+1. **Proposé : TE AMPSEAL 35 voies**, embase 776163-1 et fiche 776164-1 (détail dans [faisceau.md](fiches-techniques/faisceau.md)). Critère : un connecteur étanche d'**au moins 35 voies**, embase coudée pour circuit imprimé, avec sa fiche, ses contacts et la pince adaptée. **C'est lui qui fixe le coût** : on compare les prix avant de dessiner.
 2. Un petit connecteur de l'adaptateur vers **J5** pour A9, A10 et VSS.
 3. Pistes larges pour injecteurs et 12 V, plan de masse, nom de chaque voie sérigraphié.
 4. **Imprimer à l'échelle 1:1** et poser le papier sur la carte et le connecteur avant de commander.
@@ -58,7 +58,7 @@ Broches de la carte vérifiées sur le schéma v0.4 (numérotation 1-20 / 21-40 
 | Pompe | Fusible 15 A, **relais commandé par la broche 16** | 1,5 à 2,5 mm² |
 | Contrôleur lambda (plus tard) | Fusible 5 A | 1 mm² |
 | Capteurs, commandes | — | 0,5 mm² |
-| Masse de la carte | — | 4 mm² |
+| Masse de la carte | — | 2 × 1,5 mm² |
 
 Fusibles et sections sont des valeurs usuelles, à vérifier avec la notice de la pompe et la longueur des fils.
 

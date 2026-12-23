@@ -2,6 +2,18 @@
 
 Créé le 23 décembre 2026 pour la carte Speeduino n° 2 (v0.4.3d) et le nouvel adaptateur. **35 voies**, dont 4 de réserve. Les broches de la carte viennent du schéma v0.4 (`speeduino/speeduino-v0-4-3d-tht-schema.pdf`, feuille 5) et ont été comparées une à une, sans doublon. Les colonnes vides se remplissent pendant le câblage.
 
+## Connecteur proposé : TE AMPSEAL 35 voies
+
+| Pièce | Référence | Prix relevé (recherche du 23/12) |
+|---|---|---|
+| Embase coudée pour circuit imprimé | **776163-1** | [RS](https://ie.rs-online.com/web/p/products/7181462) 13,37 € HT · 16,45 € TTC |
+| Fiche femelle étanche (côté faisceau) | **776164-1** | [RS](https://befr.rs-online.com/web/p/products/6809437) 17,24 € HT · 20,26 € TTC, contacts non compris |
+| Contacts à sertir | **770854-1** × 40 | Kit fiche + contacts [eBay](https://www.ebay.co.uk/itm/132180933878) 17,35 £ |
+
+- Fil accepté : **0,5 à 1,5 mm²**, isolant de 1,7 à 2,7 mm. 8 A par contact étamé, 17 A doré.
+- Embase et fiche doivent avoir **le même détrompeur** (-1 avec -1, noir).
+- Empreinte KiCad : absente de la bibliothèque officielle consultée ; [SnapMagic](https://www.snapeda.com/parts/1-776180-1/TE%20Connectivity/view-part/) en propose pour la 1-776180-1. À comparer au plan TE avant toute commande.
+
 ## Voies de l'adaptateur
 
 | Repère | Fonction | Broche carte | Destination | 1er démarrage | Voie du connecteur | Couleur du fil | Bip OK |
@@ -70,7 +82,7 @@ Fusibles et sections (plan n° 5) : valeurs usuelles, pas issues d'une fiche.
 ## Règles de masse
 
 1. Un seul point de masse sur le bloc moteur, relié au − batterie par une tresse.
-2. Masse de la carte : fil court de 4 mm² vers ce point.
+2. Masse de la carte : **2 fils de 1,5 mm²** (2 voies GND) vers ce point ; le contact AMPSEAL n'accepte pas plus gros.
 3. Masse des bobines : directement au bloc, jamais par la carte.
 4. Masse des capteurs : à la carte seulement (M-1, M-2, M-3).
 5. Boîtier à fusibles : sa propre masse, contrôlée avant chaque mise sous tension.
