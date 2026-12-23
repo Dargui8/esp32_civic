@@ -53,6 +53,15 @@ Dernière mise à jour : 22 décembre 2026 (plan n° 4 : repartir sur la carte n
 |   | → électrovanne (37), ventilateur (15) | | |
 | 7 | **Régime** : capteurs Hall branchés (ou simulateur de signaux sur un second Arduino), moteur tourné à la main | Régime affiché, synchro | Vérifier JP2/JP3 et JP4/JP5 |
 
+#### Relevé au banc (23/12, sans Arduino, JP1 sur 5 V)
+
+- Les 4 transistors d'injecteurs sont neufs et soudés. Q3 : commande ↔ masse 101 kΩ, milieu ↔ masse 3,5 MΩ : bon. D7 luit faiblement au branchement, puis s'éteint.
+- **U2 (TC4424, bobines 1 et 2) à remplacer** : broche 2 ↔ masse 0 Ω (intermittent, 100 kΩ attendus, voie saine U2.4 correcte), et D1 (bobine 2) reste allumée 1 à 10 s au branchement, de plus en plus longtemps.
+- [ ] Retirer U2, puis mesurer entre les trous 2 et 3 : 100 kΩ = la puce était en cause ; 0 Ω = défaut sur la carte.
+- [ ] Souder un support DIP-8, monter une TC4424A neuve, vérifier que D1 et D2 restent éteintes au branchement.
+- [ ] **Aucune bobine branchée** avant que les 4 voyants IGN restent éteints au branchement.
+- [ ] Pas encore relevé : 5 V entre J1 et J6, tenue 2 minutes sous tension.
+
 ### Étape 4 — Montage sur la voiture
 1. **Masse** : fil court et épais de la borne GND de la carte au bloc moteur, plus le bloc au − batterie. Bobines, électrovanne et boîtier à fusibles à la masse **directement au bloc**.
 2. Moteur arrêté, **pompe coupée**, contact mis :
