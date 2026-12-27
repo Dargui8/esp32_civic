@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MC33810")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU.pretty")(options "")(descr ""))
+  (lib (name "ECU_Aptiv")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU_Aptiv.pretty")(options "")(descr "Aptiv SICMA"))
+  (lib (name "ECU_Bosch")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU_Bosch.pretty")(options "")(descr "Bosch CJ125 SOIC24"))
+)
