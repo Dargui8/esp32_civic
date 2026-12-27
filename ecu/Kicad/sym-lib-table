@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "MC33810")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/MC33810.kicad_sym")(options "")(descr ""))
   (lib (name "ECU_Aptiv")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/ECU_Aptiv.kicad_sym")(options "")(descr "Aptiv SICMA"))
+  (lib (name "ECU_Bosch")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/ECU_Bosch.kicad_sym")(options "")(descr "Bosch CJ125 SOIC24"))
 )
