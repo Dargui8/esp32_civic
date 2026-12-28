@@ -8790,6 +8790,11 @@
 			)
 		)
 	)
+	(sheet (at 134.62 20.32)(size 44.45 13.97)(exclude_from_sim no)(in_bom yes)(on_board yes)(dnp no)
+(stroke(width 0.1524)(type solid))(fill(color 0 0 0 0))(uuid "27e7fb58-771b-4306-9187-52fca767621c")
+(property "Sheetname" "MSPM0 et USB-C" (at 134.62 19.61 0)(effects(font(size 1.27 1.27))(justify left bottom)))
+(property "Sheetfile" "USB_BSL.kicad_sch" (at 134.62 35 0)(effects(font(size 1.27 1.27))(justify left top)))
+(instances(project "connecteur speeduino temporaire avec option cj125"(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24" (page "3")))))
 	(sheet_instances
 		(path "/"
 			(page "1")

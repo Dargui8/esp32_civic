@@ -1,0 +1,17 @@
+Quantité;Repères;MPN;Valeur;Empreinte;DigiKey Belgique
+1;C301;CL21B475KOFNNNE;4u7;Capacitor_SMD:C_0805_2012Metric;https://www.digikey.be/en/products/detail/samsung-electro-mechanics/CL21B475KOFNNNE/3888531
+4;C302, C304, C305, C309;CC0805KRX7R9BB104;100nF;Capacitor_SMD:C_0805_2012Metric;https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB104/303050
+2;C303, C310;CL21B474KBFNNNE;470nF;Capacitor_SMD:C_0805_2012Metric;https://www.digikey.be/en/products/detail/samsung-electro-mechanics/CL21B474KBFNNNE/3886697
+1;C306;CC0805KKX7R8BB105;1uF;Capacitor_SMD:C_0805_2012Metric;https://www.digikey.be/en/products/detail/yageo/CC0805KKX7R8BB105/2833621
+2;C307, C308;CL31A226KAHNNNE;22uF;Capacitor_SMD:C_1206_3216Metric;https://www.digikey.be/en/products/detail/samsung-electro-mechanics/CL31A226KAHNNNE/3891133
+1;C311;CC0805KRX7R9BB103;10nF;Capacitor_SMD:C_0805_2012Metric;https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046
+1;D301;USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6;https://www.digikey.be/en/products/detail/stmicroelectronics/USBLC6-2SC6/1121688
+1;J301;USB4105-GF-A;USB4105-GF-A;Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal;https://www.digikey.be/en/products/detail/gct/USB4105-GF-A/11198441
+2;R301, R302;RC0805FR-075K1L;5k1;Resistor_SMD:R_0805_2012Metric;https://www.digikey.be/en/products/detail/yageo/RC0805FR-075K1L/730935
+5;R303, R304, R305, R307, R308;RC0805FR-0710KL;10k;Resistor_SMD:R_0805_2012Metric;https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535
+1;R306;RC0805FR-0747KL;47k;Resistor_SMD:R_0805_2012Metric;https://www.digikey.be/en/products/detail/yageo/RC0805FR-0747KL/727973
+2;SW301, SW302;B3F-1000;B3F-1000;Button_Switch_THT:SW_TH_Tactile_Omron_B3F-100x;https://www.digikey.be/en/products/detail/aratas-formerly-omron-components/B3F-1000/33150
+1;U301;MCP2221A-I/SL;MCP2221A-I/SL;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;https://www.digikey.be/en/products/detail/microchip-technology/MCP2221A-I-SL/6009297
+1;U302;TXU0202DCUR;TXU0202DCUR;Package_SO:VSSOP-8_2.3x2mm_P0.5mm;https://www.digikey.be/en/products/detail/texas-instruments/TXU0202DCUR/16677096
+1;U303;M0G3507QPMRQ1;M0G3507QPMRQ1;ECU_MSPM0:M0G3507QPMRQ1_LQFP64_10x10_P0.5;https://www.digikey.be/en/products/detail/texas-instruments/M0G3507QPMRQ1/23331446
+1;U304;TPS7B6933QDBVRQ1;TPS7B6933QDBVRQ1;Package_TO_SOT_SMD:SOT-23-5;https://www.digikey.be/en/products/detail/texas-instruments/TPS7B6933QDBVRQ1/5358047
