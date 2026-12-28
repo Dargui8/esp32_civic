@@ -1924,6 +1924,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers
@@ -2158,6 +2283,18 @@
 		(uuid "1400a8f4-427e-48d0-9010-253b8549d416")
 	)
 	(junction
+		(at 254 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2cfa56dc-c3b4-4479-ad1f-f5ae636f0b48")
+	)
+	(junction
+		(at 247.65 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4dda5797-2462-4c3d-af46-f5233656e566")
+	)
+	(junction
 		(at 214.63 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2307,7 +2444,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 35.56) (xy 260.35 35.56)
+			(xy 260.35 35.56) (xy 270.51 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2334,6 +2471,26 @@
 			(type default)
 		)
 		(uuid "37fe955c-fb89-4494-b074-c3076e570aad")
+	)
+	(wire
+		(pts
+			(xy 254 74.93) (xy 240.03 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38012297-a7f2-4b4a-9aab-1f8cac530b8f")
+	)
+	(wire
+		(pts
+			(xy 254 74.93) (xy 257.81 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ea89c0b-9c78-4ee0-af9a-2d9f55ca440d")
 	)
 	(wire
 		(pts
@@ -2367,7 +2524,17 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 38.1) (xy 266.7 38.1)
+			(xy 247.65 72.39) (xy 240.03 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58089138-9788-4d67-b384-6fa4611a9e2b")
+	)
+	(wire
+		(pts
+			(xy 266.7 38.1) (xy 270.51 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2427,6 +2594,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 68.58) (xy 254 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8100355a-2926-4624-9e76-6015fb7c9649")
+	)
+	(wire
+		(pts
 			(xy 106.68 38.1) (xy 104.14 38.1)
 		)
 		(stroke
@@ -2454,6 +2631,16 @@
 			(type default)
 		)
 		(uuid "96c28952-0fca-44c3-8902-250a6cde505f")
+	)
+	(wire
+		(pts
+			(xy 247.65 72.39) (xy 257.81 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a20846e3-bdcb-4238-8f64-a08b80258504")
 	)
 	(wire
 		(pts
@@ -2577,6 +2764,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 68.58) (xy 247.65 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dda910dc-cd28-41cb-bf2e-eb02b4db5206")
+	)
+	(wire
+		(pts
 			(xy 260.35 31.75) (xy 260.35 35.56)
 		)
 		(stroke
@@ -2625,9 +2822,31 @@
 		)
 		(uuid "fd91f6d3-a7fd-40c1-bc66-ddb5e4cf0c13")
 	)
-	(global_label "BSL RX"
+	(global_label "TX carte"
 		(shape input)
-		(at 267.97 38.1 0)
+		(at 209.55 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1f9f099c-d564-4be5-b391-7b51191d9bd1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.582 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RX carte (3.3V)"
+		(shape input)
+		(at 257.81 72.39 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2635,9 +2854,9 @@
 			)
 			(justify left)
 		)
-		(uuid "e9e34ed9-f21a-48fe-9c8f-187f12e670b2")
+		(uuid "26e3089f-26ae-48ca-a90b-4985e54f34bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 277.9099 38.1 0)
+			(at 275.8538 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2649,7 +2868,7 @@
 	)
 	(global_label "BSL TX"
 		(shape input)
-		(at 267.97 35.56 0)
+		(at 270.51 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2657,14 +2876,80 @@
 			)
 			(justify left)
 		)
-		(uuid "fdc240aa-b380-4fea-9ad8-d3d90329f8dd")
+		(uuid "27c13fd0-f766-4dbd-839e-affda980d437")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 277.6075 35.56 0)
+			(at 280.1475 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BSL RX"
+		(shape input)
+		(at 270.51 35.56 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9f011b8-8ed6-4cfb-9542-029c69dbdf6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 280.4499 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TX carte (3.3V)"
+		(shape input)
+		(at 257.81 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9632843-6f9f-46a8-ad03-be6597b3f31a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.5514 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RX carte"
+		(shape input)
+		(at 209.55 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "db692618-b9b3-4f9c-8b8b-c5278a5fe908")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.2796 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -2948,6 +3233,72 @@
 			(project "connecteur speeduino temporaire avec option cj125"
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
 					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 240.03 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31f2ef1a-bda0-4b63-944b-f3c9222caf33")
+		(property "Reference" "#PWR072"
+			(at 240.03 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 240.03 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 240.03 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d95412b1-eb86-4530-a361-1fd378e2bff2")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -4028,6 +4379,71 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
+		(at 254 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "732a9fa9-b358-459c-97c7-b554d24e6f5f")
+		(property "Reference" "#PWR075"
+			(at 254 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 250.698 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 254 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cec8006a-e95f-403e-9aca-fc3f7b006c29")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
 		(at 266.7 21.59 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4152,6 +4568,71 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
 					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 247.65 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bdc9d95-50f2-43d9-89ed-b95e7ac6d581")
+		(property "Reference" "#PWR074"
+			(at 247.65 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 244.602 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 247.65 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 247.65 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a6848e82-565e-429b-a561-2542d9057b11")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -4310,6 +4791,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 240.03 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87e842cb-a5ac-473e-b60c-d16fed3a61d0")
+		(property "Reference" "#PWR073"
+			(at 240.03 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 240.03 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 240.03 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ad50af46-37fc-4c75-9752-b539aeff432a")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 153.67 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4368,6 +4915,93 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:R_10k_RC0805FR-0710KL")
+		(at 247.65 63.5 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f50a8de-3a36-4f2a-b29a-f27744d997f6")
+		(property "Reference" "R19"
+			(at 242.316 61.468 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 247.65 61.722 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 247.65 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 247.65 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 247.65 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 247.65 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 247.65 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "87fb0748-d8b0-4b1f-9599-56208749dc37")
+		)
+		(pin "2"
+			(uuid "84d76ccc-6de8-48d9-8fdf-ba7512c7045f")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -4434,6 +5068,110 @@
 			(project "connecteur speeduino temporaire avec option cj125"
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
 					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_USB:TXU0202DCUR")
+		(at 224.79 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9aad23ab-01e1-4245-9cdc-46fd64efba00")
+		(property "Reference" "5V-3.3V1"
+			(at 224.79 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TXU0202DCUR"
+			(at 224.79 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:VSSOP-8_2.3x2mm_P0.5mm"
+			(at 224.79 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/txu0202.pdf"
+			(at 224.79 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TXU0202DCUR"
+			(at 224.79 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/texas-instruments/TXU0202DCUR/16677096"
+			(at 224.79 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "8"
+			(uuid "7fb37da9-e24b-4dcd-bd1b-19a50b210f54")
+		)
+		(pin "2"
+			(uuid "a4c50530-ac47-4856-9e96-66c72ecadb16")
+		)
+		(pin "4"
+			(uuid "1324856e-2a68-44c9-8c96-009a77151df1")
+		)
+		(pin "1"
+			(uuid "03d2ce5a-5784-4763-b79d-25783a73c660")
+		)
+		(pin "3"
+			(uuid "9c691667-1891-414a-9361-ece6098014d9")
+		)
+		(pin "5"
+			(uuid "0aeadff8-758a-4b12-9983-a93f1d05b796")
+		)
+		(pin "7"
+			(uuid "0410909d-9289-4314-8f5f-d3cf6498e695")
+		)
+		(pin "6"
+			(uuid "9e5a6641-2111-45a6-a11a-5c5c1c3cd819")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "5V-3.3V1")
 					(unit 1)
 				)
 			)
@@ -4991,6 +5729,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 209.55 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9987fc7-c252-434e-97c3-25268d53ad5f")
+		(property "Reference" "#PWR070"
+			(at 209.55 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 209.55 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 209.55 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a5c437da-daa0-4e01-afe6-74a8ed7e2a50")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 163.83 71.12 0)
 		(unit 1)
@@ -5130,10 +5934,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e3da0eaf-dcb8-4e23-a707-f69aa6711dff")
 		(property "Reference" "USB-UART"
-			(at 190.5 25.4 0)
+			(at 190.246 32.004 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5239,6 +6042,93 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
 					(reference "USB-UART")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:R_10k_RC0805FR-0710KL")
+		(at 254 63.5 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e57e4bbb-4ed7-4b01-9248-f6e7c91d63e2")
+		(property "Reference" "R20"
+			(at 248.666 61.468 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 254 61.722 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 254 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 254 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 254 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 254 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 254 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "21698be5-1ff5-411f-a09c-89ba47f14735")
+		)
+		(pin "2"
+			(uuid "a9aea7f8-0d1d-4ff8-a31b-1172349c5193")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -5395,6 +6285,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 38.1 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec2889df-2405-431f-9ada-29be6ee24918")
+		(property "Reference" "#PWR069"
+			(at 31.75 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 34.29 55.8799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "47d4d4ce-c0e1-4ba6-a61d-230ec557a44f")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ECU_MSPM0:C_470nF_CL21B474KBFNNNE")
 		(at 163.83 66.04 90)
 		(unit 1)
@@ -5542,6 +6499,72 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 209.55 77.47 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f59eb6d1-50a4-4208-8be1-89ea23b48dc6")
+		(property "Reference" "#PWR071"
+			(at 209.55 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 209.55 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 209.55 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "991ac1fa-2a51-4b81-8694-476f432bb7cc")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b/a1df1bbc-0733-4d38-b10b-8b8ac24e7e41"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)

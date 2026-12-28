@@ -1240,6 +1240,140 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ECU_MSPM0:C_10nF_CC0805KRX7R9BB103"
+			(pin_names
+				(offset 0.8)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10nF"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "CC0805KRX7R9BB103"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_10nF_CC0805KRX7R9BB103_0_1"
+				(polyline
+					(pts
+						(xy -0.5 -1.7) (xy -0.5 1.7)
+					)
+					(stroke
+						(width 0.28)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.5 -1.7) (xy 0.5 1.7)
+					)
+					(stroke
+						(width 0.28)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_10nF_CC0805KRX7R9BB103_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.58)
+					(name "~"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 4.58)
+					(name "~"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ECU_MSPM0:C_1uF_CC0805KKX7R8BB105"
 			(pin_names
 				(offset 0.8)
@@ -3000,6 +3134,127 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ECU_MSPM0:R_15k_RC0805FR-0715KL"
+			(pin_names
+				(offset 0.8)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "15k"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0715KL/727608"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "RC0805FR-0715KL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0715KL/727608"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_15k_RC0805FR-0715KL_0_1"
+				(rectangle
+					(start -2.54 1.05)
+					(end 2.54 -1.05)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_15k_RC0805FR-0715KL_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ECU_MSPM0:R_33R_RC0805FR-0733RL"
 			(pin_names
 				(offset 0.8)
@@ -4027,6 +4282,185 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDPWR"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 156.21 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e09a29e-f137-4663-bb1c-fcccf0333a38")
 	)
 	(junction
 		(at 231.14 30.48)
@@ -4047,6 +4481,12 @@
 		(uuid "1e9c462f-6789-4512-b590-350687f6c8f3")
 	)
 	(junction
+		(at 147.32 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "227060cd-b915-4073-974e-52f92d68c9cf")
+	)
+	(junction
 		(at 189.23 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4065,6 +4505,18 @@
 		(uuid "3e27aabc-a2a2-4299-979b-9691f1352fb3")
 	)
 	(junction
+		(at 162.56 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "415607ce-e465-4ba0-8540-6b7e1e92c936")
+	)
+	(junction
+		(at 81.28 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5474896a-0988-4476-b048-f87c5b6bb887")
+	)
+	(junction
 		(at 33.02 17.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4075,6 +4527,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5bae7a49-2a75-4a52-b6d0-11d150560c99")
+	)
+	(junction
+		(at 252.73 15.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6017a93c-c7d7-4d9d-983d-02f002a7bc87")
+	)
+	(junction
+		(at 115.57 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60c4ce5e-22bb-40dc-b252-66d6e4198478")
 	)
 	(junction
 		(at 44.45 17.78)
@@ -4101,16 +4565,22 @@
 		(uuid "801ab593-af5a-4405-8644-4853946cb966")
 	)
 	(junction
-		(at 252.73 15.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8759ab1a-5b24-47df-b97d-9377f46a5dcf")
-	)
-	(junction
 		(at 78.74 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "955357e4-60e8-4eb3-874e-ce017842ace3")
+	)
+	(junction
+		(at 153.67 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c05de2e6-f98d-4368-a5bd-a34aa4a159bc")
+	)
+	(junction
+		(at 166.37 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9a1937e-d415-43a7-bf10-cb5246664958")
 	)
 	(junction
 		(at 124.46 83.82)
@@ -4148,7 +4618,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 114.3) (xy 111.76 114.3)
+			(xy 135.89 114.3) (xy 115.57 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4228,6 +4698,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 109.22) (xy 153.67 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1157698c-aa8d-4f13-be04-338cb756329a")
+	)
+	(wire
+		(pts
 			(xy 278.13 25.4) (xy 271.78 25.4)
 		)
 		(stroke
@@ -4248,7 +4728,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 101.6) (xy 140.97 101.6)
+			(xy 189.23 101.6) (xy 135.89 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4258,7 +4738,17 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 109.22) (xy 189.23 109.22)
+			(xy 162.56 109.22) (xy 189.23 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1960290b-cfec-44e0-864f-2dcc5c82ba1d")
+	)
+	(wire
+		(pts
+			(xy 113.03 109.22) (xy 143.51 109.22)
 		)
 		(stroke
 			(width 0)
@@ -4298,7 +4788,27 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 54.61) (xy 124.46 54.61)
+			(xy 156.21 106.68) (xy 156.21 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29907d83-6f5f-49f6-9405-bc388b304cd6")
+	)
+	(wire
+		(pts
+			(xy 153.67 109.22) (xy 162.56 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "319ebb58-19f3-431d-bc97-941de6925e76")
+	)
+	(wire
+		(pts
+			(xy 55.88 54.61) (xy 125.73 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4308,13 +4818,13 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 15.24) (xy 257.81 15.24)
+			(xy 81.28 114.3) (xy 81.28 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34a70b6a-0e5c-405d-86d9-e0c8a79058f5")
+		(uuid "363f96fa-966d-447e-bf28-3ccfb18b240c")
 	)
 	(wire
 		(pts
@@ -4358,6 +4868,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 81.28) (xy 124.46 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e51de20-5ae9-4c13-acff-8dff0a183309")
+	)
+	(wire
+		(pts
 			(xy 157.48 91.44) (xy 189.23 91.44)
 		)
 		(stroke
@@ -4388,6 +4908,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 15.24) (xy 252.73 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a7d0ea3-a083-44b3-9be4-7510eece0a71")
+	)
+	(wire
+		(pts
 			(xy 41.91 64.77) (xy 34.29 64.77)
 		)
 		(stroke
@@ -4408,13 +4938,13 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 15.24) (xy 252.73 15.24)
+			(xy 166.37 106.68) (xy 166.37 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5a1a1691-971d-4c03-8315-1e5ab82b17de")
+		(uuid "58bae72e-20de-4bfb-8945-dbbb4a3bf2e0")
 	)
 	(wire
 		(pts
@@ -4498,6 +5028,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 106.68) (xy 156.21 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ba54224-9956-4116-938d-97387efa52ac")
+	)
+	(wire
+		(pts
 			(xy 78.74 62.23) (xy 78.74 68.58)
 		)
 		(stroke
@@ -4528,7 +5068,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 78.74) (xy 121.92 78.74)
+			(xy 116.84 78.74) (xy 123.19 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4608,23 +5148,23 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 76.2) (xy 133.35 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "813b9208-1237-4e6e-8fc5-4443d8ec83c5")
-	)
-	(wire
-		(pts
-			(xy 140.97 101.6) (xy 140.97 114.3)
+			(xy 135.89 101.6) (xy 135.89 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8243040a-043b-45fc-b1b8-354ffd6013e5")
+	)
+	(wire
+		(pts
+			(xy 158.75 15.24) (xy 157.48 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85b07a2d-2a91-4082-9cde-c9881e106588")
 	)
 	(wire
 		(pts
@@ -4635,6 +5175,16 @@
 			(type default)
 		)
 		(uuid "8910fe02-1578-43bc-ab97-36ae7b1340a8")
+	)
+	(wire
+		(pts
+			(xy 166.37 106.68) (xy 189.23 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b113f2e-2ce9-4e4e-a96b-f9f6316bb628")
 	)
 	(wire
 		(pts
@@ -4698,7 +5248,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 57.15) (xy 44.45 57.15)
+			(xy 123.19 57.15) (xy 44.45 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4738,7 +5288,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 106.68) (xy 189.23 106.68)
+			(xy 133.35 106.68) (xy 143.51 106.68)
 		)
 		(stroke
 			(width 0)
@@ -4798,6 +5348,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 106.68) (xy 166.37 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abc35c7e-9b7d-48a5-a64d-12d7ee5e46ec")
+	)
+	(wire
+		(pts
 			(xy 257.81 15.24) (xy 257.81 25.4)
 		)
 		(stroke
@@ -4828,6 +5388,26 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 119.38) (xy 111.76 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aef19114-c2ba-40c2-ad37-2d09b342ae55")
+	)
+	(wire
+		(pts
+			(xy 80.01 116.84) (xy 81.28 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b37ba391-b1ee-4ab7-b637-d3bf52cd419d")
+	)
+	(wire
+		(pts
 			(xy 116.84 96.52) (xy 189.23 96.52)
 		)
 		(stroke
@@ -4848,7 +5428,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 78.74) (xy 121.92 57.15)
+			(xy 123.19 78.74) (xy 123.19 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4888,7 +5468,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 54.61) (xy 124.46 81.28)
+			(xy 125.73 54.61) (xy 125.73 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4958,6 +5538,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 114.3) (xy 111.76 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ead49a26-c0bd-42e4-b0cb-93daa4e8191e")
+	)
+	(wire
+		(pts
 			(xy 26.67 95.25) (xy 26.67 92.71)
 		)
 		(stroke
@@ -4995,6 +5585,16 @@
 			(type default)
 		)
 		(uuid "f1b1d724-7133-494f-a35c-83b7b413a18a")
+	)
+	(wire
+		(pts
+			(xy 162.56 109.22) (xy 162.56 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1de5d4c-f4e7-4ceb-9c3f-37e1f18b33ba")
 	)
 	(wire
 		(pts
@@ -5038,6 +5638,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 76.2) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f905d7b2-4150-46e4-a3c9-16ba52435695")
+	)
+	(wire
+		(pts
 			(xy 135.89 64.77) (xy 142.24 64.77)
 		)
 		(stroke
@@ -5065,6 +5675,16 @@
 			(type default)
 		)
 		(uuid "fa30acca-679c-4ee7-a45d-50747648b273")
+	)
+	(wire
+		(pts
+			(xy 252.73 15.24) (xy 257.81 15.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa9f4841-cf74-4a44-afed-c209fb9e8f8c")
 	)
 	(global_label "Nerst voltage"
 		(shape input)
@@ -5110,9 +5730,9 @@
 			)
 		)
 	)
-	(global_label "RX carte"
+	(global_label "Heater -"
 		(shape input)
-		(at 189.23 88.9 180)
+		(at 80.01 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5120,9 +5740,31 @@
 			)
 			(justify right)
 		)
-		(uuid "1349c8fa-bdb0-4054-9d10-b217799a733f")
+		(uuid "17d7142d-5fcf-4982-9dff-125fe50d2c79")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.9596 88.9 0)
+			(at 68.3162 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "TX carte (3.3V)"
+		(shape input)
+		(at 189.23 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "22bf659e-f9a3-4d25-859a-b86074e730cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.4886 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5286,28 +5928,6 @@
 			)
 		)
 	)
-	(global_label "TX carte"
-		(shape input)
-		(at 189.23 86.36 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d68fae01-0f73-4e2c-92df-c082ea0a4ec9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.262 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "AUX1"
 		(shape input)
 		(at 189.23 119.38 180)
@@ -5321,6 +5941,28 @@
 		(uuid "d9c4f797-87ed-443a-8743-630725170c00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 181.4067 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RX carte (3.3V)"
+		(shape input)
+		(at 189.23 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dad60035-f335-4788-bc7c-914695c4360a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.1862 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5370,6 +6012,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Heater DIAG"
+		(shape input)
+		(at 111.76 111.76 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f60b66fb-78fe-4ccc-b5ee-bcf1e94961ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 126.1148 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -5531,17 +6195,16 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 147.32 15.24 90)
+		(lib_id "power:+3.3V")
+		(at 147.32 15.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "068dc37c-5ba4-4929-a7cc-35ae8e20e60a")
+		(uuid "04b386a7-b4af-4589-9369-41729efb5dc3")
 		(property "Reference" "#PWR041"
-			(at 153.67 15.24 0)
+			(at 147.32 19.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5549,13 +6212,12 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 151.13 15.2399 90)
+		(property "Value" "+3.3V"
+			(at 143.764 13.208 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5576,7 +6238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
 			(at 147.32 15.24 0)
 			(effects
 				(font
@@ -5586,7 +6248,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "30fd7039-718d-4158-a799-ac0796bc0738")
+			(uuid "97934c11-d9fe-4599-9a6d-1dc877a39df1")
 		)
 		(instances
 			(project ""
@@ -6116,10 +6778,9 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2d5e5a08-fd36-4f9a-be24-72ee3dc220b8")
 		(property "Reference" "U4"
-			(at 215.9 22.86 0)
+			(at 215.392 29.972 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6127,7 +6788,7 @@
 			)
 		)
 		(property "Value" "TPS7B6933QDBVRQ1"
-			(at 215.9 25.4 0)
+			(at 215.646 39.624 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6198,6 +6859,91 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:C_100nF_CC0805KRX7R9BB104")
+		(at 152.4 15.24 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "318196a8-7db5-4c2a-a14b-230a11bb71da")
+		(property "Reference" "C15"
+			(at 149.86 16.256 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 156.464 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 152.4 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB104/303050"
+			(at 152.4 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 152.4 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB104/303050"
+			(at 152.4 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4029bed5-f01f-4870-8801-e2ad2052e50f")
+		)
+		(pin "2"
+			(uuid "ad6ebced-21f5-4ca2-af72-9fa9afdb90b7")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -7095,6 +7841,93 @@
 		)
 	)
 	(symbol
+		(lib_id "ECU_MSPM0:R_15k_RC0805FR-0715KL")
+		(at 156.21 115.57 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5653f3b4-eec7-4127-827f-bdee0734b713")
+		(property "Reference" "R24"
+			(at 158.496 113.538 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "15k"
+			(at 156.464 113.792 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 156.21 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0715KL/727608"
+			(at 156.21 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 156.21 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0715KL"
+			(at 156.21 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0715KL/727608"
+			(at 156.21 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4ed7828a-d362-436a-81d4-67b2a26ef9a7")
+		)
+		(pin "1"
+			(uuid "17ebba6b-7b8c-446c-b1a4-da978c81b60b")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ECU_MSPM0:C_100nF_CC0805KRX7R9BB104")
 		(at 189.23 45.72 90)
 		(unit 1)
@@ -7265,6 +8098,92 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:C_100nF_CC0805KRX7R9BB104")
+		(at 104.14 129.54 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "645539ca-661e-4866-83c5-20bb3b0c2920")
+		(property "Reference" "C18"
+			(at 104.14 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 104.14 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 104.14 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB104/303050"
+			(at 104.14 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 104.14 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB104/303050"
+			(at 104.14 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "165b864a-ecc6-459e-9d1f-e71763fcbe95")
+		)
+		(pin "2"
+			(uuid "1c7d1fab-2de1-4c2f-9216-fde4af51e424")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -7486,6 +8405,94 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:R_10k_RC0805FR-0710KL")
+		(at 115.57 119.38 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "764949b8-09ce-485f-acbc-f58981c06854")
+		(property "Reference" "R25"
+			(at 118.11 118.1099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 118.11 120.6499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 115.57 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 115.57 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 115.57 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 115.57 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 115.57 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cf2ce553-184d-4c4f-8f22-9ef4e187b25a")
+		)
+		(pin "2"
+			(uuid "ba507aa4-194f-4fef-a2bd-64b94b30802b")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -7714,17 +8721,34 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 81.28 111.76 180)
+		(lib_id "ECU_MSPM0:R_15k_RC0805FR-0715KL")
+		(at 153.67 115.57 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "79e11486-7936-4bd4-84df-bdd7d38f503c")
-		(property "Reference" "#PWR043"
-			(at 81.28 105.41 0)
+		(uuid "7c12bf83-a55c-45f7-8f9f-d7f16f5f0f55")
+		(property "Reference" "R23"
+			(at 151.638 113.792 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15k"
+			(at 153.67 113.792 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 153.67 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7732,16 +8756,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 81.28 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 111.76 0)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0715KL/727608"
+			(at 153.67 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7749,8 +8765,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 81.28 111.76 0)
+		(property "Description" ""
+			(at 153.67 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7758,22 +8774,34 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 111.76 0)
+		(property "MPN" "RC0805FR-0715KL"
+			(at 153.67 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0715KL/727608"
+			(at 153.67 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "803fde4f-2a89-463e-97ba-6b3a2abeab50")
 		)
 		(pin "1"
-			(uuid "5dd72355-6440-4d68-98c3-fc061566c803")
+			(uuid "85302992-c849-4fac-b323-38029f3e1e73")
 		)
 		(instances
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
-					(reference "#PWR043")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -7841,6 +8869,72 @@
 			(project "connecteur speeduino temporaire avec option cj125"
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 153.67 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "85d49e3c-5966-43bb-9427-46adbcba14ed")
+		(property "Reference" "#PWR076"
+			(at 153.67 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 153.67 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "584d6cd4-460a-415f-b0ce-f4af6243bd33")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -8517,6 +9611,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 156.21 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91e5a75a-922a-4b28-b115-e608ece0881d")
+		(property "Reference" "#PWR077"
+			(at 156.21 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 156.21 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 156.21 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 156.21 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d509b293-9701-4df1-8c5a-aed259766b4a")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 64.77 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8581,16 +9741,25 @@
 		)
 	)
 	(symbol
-		(lib_id "ECU_MSPM0:C_22uF_CL31A226KAHNNNE")
-		(at 252.73 20.32 90)
+		(lib_id "power:GND")
+		(at 158.75 15.24 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9e61d524-e2fb-4e90-83cb-be233dfbb08e")
-		(property "Reference" "C11"
-			(at 252.984 18.542 90)
+		(uuid "9e6a33ad-397b-43a7-ad21-e82d28eba5e5")
+		(property "Reference" "#PWR068"
+			(at 165.1 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 161.29 16.256 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8598,17 +9767,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 252.984 22.352 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 252.73 20.32 0)
+		(property "Footprint" ""
+			(at 158.75 15.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8616,8 +9776,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.be/en/products/detail/samsung-electro-mechanics/CL31A226KAHNNNE/3891133"
-			(at 252.73 20.32 0)
+		(property "Datasheet" ""
+			(at 158.75 15.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8625,26 +9785,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 252.73 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CL31A226KAHNNNE"
-			(at 252.73 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKey" "https://www.digikey.be/en/products/detail/samsung-electro-mechanics/CL31A226KAHNNNE/3891133"
-			(at 252.73 20.32 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 158.75 15.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8653,15 +9795,97 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc2dd577-2714-4fa0-9fae-1265eee88662")
-		)
-		(pin "2"
-			(uuid "6e29a1ff-b5bf-47f9-b368-56c681bdfc99")
+			(uuid "0fd58d0b-b7e9-4f00-b81d-fc28e178e3f4")
 		)
 		(instances
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
-					(reference "C11")
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:R_10k_RC0805FR-0710KL")
+		(at 148.59 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a8be2547-e519-448c-a7e9-738fc73def3f")
+		(property "Reference" "R22"
+			(at 141.732 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "23c8a59d-4236-4cba-8b04-c36ee95e15fd")
+		)
+		(pin "1"
+			(uuid "f4606dd0-6b3f-4dcf-9044-e958148b9144")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -8801,6 +10025,93 @@
 		)
 	)
 	(symbol
+		(lib_id "ECU_MSPM0:C_10nF_CC0805KRX7R9BB103")
+		(at 162.56 120.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "acbc9966-a232-4feb-89cf-a898d2129f4c")
+		(property "Reference" "C16"
+			(at 158.242 119.126 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10nF"
+			(at 163.576 121.666 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 162.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+			(at 162.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
+			(at 162.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+			(at 162.56 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "379bc3b5-ac4c-4834-9afb-45630de5b222")
+		)
+		(pin "2"
+			(uuid "1c72b9c8-cec8-40a6-bc36-d8763706a690")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 86.36 62.23 0)
 		(unit 1)
@@ -8933,6 +10244,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 166.37 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b45adcdd-4201-4b23-99a1-2ea34e353887")
+		(property "Reference" "#PWR079"
+			(at 166.37 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 166.37 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30b73778-aabe-454d-83fd-56ccbd90b841")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 278.13 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8998,6 +10375,91 @@
 		)
 	)
 	(symbol
+		(lib_id "ECU_MSPM0:R_10k_RC0805FR-0710KL")
+		(at 148.59 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b8d3e465-5a41-42e8-9597-ba44fbd7bf6f")
+		(property "Reference" "R21"
+			(at 141.986 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 148.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 148.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 148.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 148.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 148.59 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2ce99211-3601-4287-a653-083ba05074af")
+		)
+		(pin "1"
+			(uuid "b8ca56f8-27f0-4d0c-83e0-a324c6eecb11")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 120.65 81.28 90)
 		(unit 1)
@@ -9007,7 +10469,7 @@
 		(dnp no)
 		(uuid "bb7ea43e-3bd0-42df-ac85-18e5ac6d5d5b")
 		(property "Reference" "R2"
-			(at 120.65 79.248 90)
+			(at 124.46 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9059,6 +10521,247 @@
 			(project "connecteur speeduino temporaire avec option cj125"
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 81.28 111.76 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd14c74e-3d57-43f3-8084-44f285ee2d25")
+		(property "Reference" "#PWR043"
+			(at 76.2 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 77.47 111.6329 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 81.28 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8d0a8b81-9fff-4b77-90dd-349a796145f7")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:C_10nF_CC0805KRX7R9BB103")
+		(at 252.73 20.32 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c10e2a7d-2163-44b5-a7e6-5822cb17c71b")
+		(property "Reference" "C11"
+			(at 252.984 18.288 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10nF"
+			(at 252.984 22.352 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 252.73 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+			(at 252.73 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 252.73 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
+			(at 252.73 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+			(at 252.73 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7ba00582-8013-4939-8c9f-9a8280f29d5c")
+		)
+		(pin "1"
+			(uuid "d4110e0e-350f-49dc-90a2-cae8a14f8fa5")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:C_10nF_CC0805KRX7R9BB103")
+		(at 166.37 120.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cf222760-5eaa-42c3-b8e2-6b1b669b8f4a")
+		(property "Reference" "C17"
+			(at 166.624 119.126 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10nF"
+			(at 167.64 121.412 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 166.37 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+			(at 166.37 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 166.37 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB103"
+			(at 166.37 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/CC0805KRX7R9BB103/303046"
+			(at 166.37 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "98b43f03-991c-4360-8332-b0ce955e77f0")
+		)
+		(pin "1"
+			(uuid "0b9445e8-515a-4086-8e5a-5074d55915ba")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -9221,6 +10924,71 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 115.57 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dab6af2f-08da-4d08-97af-8a4dbef902a4")
+		(property "Reference" "#PWR081"
+			(at 115.57 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 115.57 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8a724604-2773-43fa-96df-aa101bac8726")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 179.07 55.88 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9356,6 +11124,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 111.76 119.38 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e693e13e-e222-424e-bb97-73e0148f1910")
+		(property "Reference" "#PWR080"
+			(at 111.76 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 111.76 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 111.76 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ba710b7-b87d-4f89-8989-4cc667bebd41")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 68.58 78.74 270)
 		(unit 1)
@@ -9484,6 +11317,72 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb30a159-4371-441e-aa50-39bd4266fe4e")
+		(property "Reference" "#PWR078"
+			(at 162.56 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.56 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4e1d8fd4-81ff-4e12-b641-6c85917fd1b1")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/9ed403ef-c7ca-45d9-afdc-4f8eda08208b"
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -9845,8 +11744,8 @@
 		)
 	)
 	(sheet
-		(at 95.25 213.36)
-		(size 187.96 95.25)
+		(at 85.09 25.4)
+		(size 26.67 7.62)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9861,7 +11760,7 @@
 		)
 		(uuid "a1df1bbc-0733-4d38-b10b-8b8ac24e7e41")
 		(property "Sheetname" "proga"
-			(at 95.25 212.6484 0)
+			(at 85.09 24.6884 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9870,7 +11769,7 @@
 			)
 		)
 		(property "Sheetfile" "progra.kicad_sch"
-			(at 95.25 309.1946 0)
+			(at 85.09 33.6046 0)
 			(effects
 				(font
 					(size 1.27 1.27)
