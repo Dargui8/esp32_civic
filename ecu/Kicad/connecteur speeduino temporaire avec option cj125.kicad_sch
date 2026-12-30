@@ -4,6 +4,9 @@
 	(generator_version "9.0")
 	(uuid "923e70ae-dc7d-4c1e-8835-6fe0ddb19c24")
 	(paper "A4")
+	(title_block
+		(title "Entre Connecteur")
+	)
 	(lib_symbols
 		(symbol "AEthanBIbli_sym:Conn_02x20_Counter_Clockwise"
 			(pin_names
@@ -3229,7 +3232,7 @@
 				(pin passive line
 					(at -10.16 5.08 0)
 					(length 5.08)
-					(name "FPS"
+					(name "FuelPS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3247,7 +3250,7 @@
 				(pin passive line
 					(at -10.16 2.54 0)
 					(length 5.08)
-					(name "FTS"
+					(name "FuelTS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3265,7 +3268,7 @@
 				(pin passive line
 					(at -10.16 0 0)
 					(length 5.08)
-					(name "OPS"
+					(name "GNDS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3283,7 +3286,7 @@
 				(pin passive line
 					(at -10.16 -2.54 0)
 					(length 5.08)
-					(name "OTS"
+					(name "OilPS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3301,7 +3304,7 @@
 				(pin passive line
 					(at -10.16 -5.08 0)
 					(length 5.08)
-					(name "FLEX"
+					(name "OilTS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3319,7 +3322,7 @@
 				(pin passive line
 					(at -10.16 -7.62 0)
 					(length 5.08)
-					(name "CLUTCH"
+					(name "GNDS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3337,7 +3340,7 @@
 				(pin passive line
 					(at -10.16 -10.16 0)
 					(length 5.08)
-					(name "SGND"
+					(name "GNDS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3944,7 +3947,7 @@
 				(pin passive line
 					(at -10.16 -27.94 0)
 					(length 5.08)
-					(name ""
+					(name "FLEX"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3962,7 +3965,7 @@
 				(pin passive line
 					(at -10.16 -30.48 0)
 					(length 5.08)
-					(name ""
+					(name "CLUTCH"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -3980,7 +3983,7 @@
 				(pin passive line
 					(at -10.16 -33.02 0)
 					(length 5.08)
-					(name ""
+					(name "GNDS"
 						(effects
 							(font
 								(size 1.143 1.143)
@@ -4617,16 +4620,16 @@
 		(uuid "337059ba-aa07-45b9-9b16-c36e7634488e")
 	)
 	(no_connect
+		(at 67.31 107.95)
+		(uuid "59d6bbe2-eccd-4269-9cfd-c9483f396d9e")
+	)
+	(no_connect
 		(at 219.71 87.63)
 		(uuid "801feff9-a1ea-48db-849d-75c10475a203")
 	)
 	(no_connect
 		(at 227.33 87.63)
 		(uuid "83f4e1c6-3800-40ac-b1dc-05024e50b28a")
-	)
-	(no_connect
-		(at 67.31 107.95)
-		(uuid "871286f5-c370-421f-b91f-fd8021ce9b96")
 	)
 	(no_connect
 		(at 229.87 87.63)
@@ -4692,16 +4695,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 100.33) (xy 77.47 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06f1a3eb-057e-4c07-816a-cf9b3051da26")
-	)
-	(wire
-		(pts
 			(xy 143.51 113.03) (xy 154.94 113.03)
 		)
 		(stroke
@@ -4719,16 +4712,6 @@
 			(type default)
 		)
 		(uuid "0bef65b2-8f5a-4879-b68a-b7accde932d1")
-	)
-	(wire
-		(pts
-			(xy 78.74 63.5) (xy 67.31 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e4d7e40-f026-4162-b290-9fb0651b091c")
 	)
 	(wire
 		(pts
@@ -4842,16 +4825,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 66.04) (xy 67.31 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d7c3e1c-5b7d-4c45-923e-7939990035b3")
-	)
-	(wire
-		(pts
 			(xy 190.5 76.2) (xy 67.31 76.2)
 		)
 		(stroke
@@ -4882,7 +4855,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 146.05) (xy 139.7 179.07)
+			(xy 139.7 146.05) (xy 139.7 168.91)
 		)
 		(stroke
 			(width 0)
@@ -5232,16 +5205,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 58.42) (xy 105.41 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57fb53c2-2c6a-4164-bee8-134ed2fb66d5")
-	)
-	(wire
-		(pts
 			(xy 189.23 105.41) (xy 189.23 93.98)
 		)
 		(stroke
@@ -5282,16 +5245,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 179.07) (xy 40.64 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5fa6bf27-6673-4281-8314-4235cd907a95")
-	)
-	(wire
-		(pts
 			(xy 142.24 123.19) (xy 152.4 123.19)
 		)
 		(stroke
@@ -5322,16 +5275,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 177.8) (xy 41.91 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62bb2efb-4f12-406d-a1d6-4d11b1e8ba40")
-	)
-	(wire
-		(pts
 			(xy 106.68 67.31) (xy 106.68 68.58)
 		)
 		(stroke
@@ -5349,16 +5292,6 @@
 			(type default)
 		)
 		(uuid "6388a507-cdf6-4a02-a8ee-435f365ad848")
-	)
-	(wire
-		(pts
-			(xy 67.31 58.42) (xy 105.41 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "638ee108-b399-401d-9b22-2fd36777ac60")
 	)
 	(wire
 		(pts
@@ -5399,16 +5332,6 @@
 			(type default)
 		)
 		(uuid "6b186705-593e-4a63-9b02-21b737973be6")
-	)
-	(wire
-		(pts
-			(xy 40.64 100.33) (xy 77.47 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d917237-3a8d-4f29-a093-acddb965c893")
 	)
 	(wire
 		(pts
@@ -5832,6 +5755,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 166.37) (xy 138.43 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c9a75a6-d2e0-4f7b-98c7-bbcc0ea3e81c")
+	)
+	(wire
+		(pts
 			(xy 109.22 81.28) (xy 109.22 86.36)
 		)
 		(stroke
@@ -5839,16 +5772,6 @@
 			(type default)
 		)
 		(uuid "9e47c4f3-9190-452e-98e4-bbcaf425ecc9")
-	)
-	(wire
-		(pts
-			(xy 139.7 179.07) (xy 40.64 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a17bee5e-4b5c-47fc-96ed-03d5b336f999")
 	)
 	(wire
 		(pts
@@ -5912,6 +5835,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 168.91) (xy 139.7 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a95dc7bb-8768-4fd5-8a09-c3ac885b201c")
+	)
+	(wire
+		(pts
 			(xy 85.09 163.83) (xy 189.23 163.83)
 		)
 		(stroke
@@ -5922,7 +5855,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 135.89) (xy 138.43 177.8)
+			(xy 138.43 135.89) (xy 138.43 166.37)
 		)
 		(stroke
 			(width 0)
@@ -6042,6 +5975,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 60.96) (xy 105.41 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8b1c89d-4359-4510-ae31-ab7318e55fa8")
+	)
+	(wire
+		(pts
 			(xy 215.9 151.13) (xy 186.69 151.13)
 		)
 		(stroke
@@ -6079,6 +6022,16 @@
 			(type default)
 		)
 		(uuid "bb7865a4-483b-4e38-9e1a-9c47c86d6667")
+	)
+	(wire
+		(pts
+			(xy 67.31 60.96) (xy 105.41 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdb20f48-7406-4413-8ce0-876ffae08b5f")
 	)
 	(wire
 		(pts
@@ -6382,16 +6335,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 101.6) (xy 78.74 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e571f3b9-13f7-446b-8572-7fb217fcb6b7")
-	)
-	(wire
-		(pts
 			(xy 67.31 68.58) (xy 85.09 68.58)
 		)
 		(stroke
@@ -6499,26 +6442,6 @@
 			(type default)
 		)
 		(uuid "f061d201-36bf-4faa-a965-e5e212ea1bf1")
-	)
-	(wire
-		(pts
-			(xy 41.91 177.8) (xy 41.91 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f07de00d-138c-474c-95fc-0fb8dabd079e")
-	)
-	(wire
-		(pts
-			(xy 41.91 101.6) (xy 78.74 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0d0a2cc-330e-4634-ac86-ca57bb5ce758")
 	)
 	(wire
 		(pts
@@ -6830,9 +6753,9 @@
 			)
 		)
 	)
-	(global_label "Aux4"
+	(global_label "Oil temp sensor"
 		(shape input)
-		(at 67.31 168.91 0)
+		(at 67.31 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6840,9 +6763,9 @@
 			)
 			(justify left)
 		)
-		(uuid "95d55d42-5f2e-456c-b990-d8f1a172c6eb")
+		(uuid "84d3647f-3bce-4aea-89b3-de92166b6b45")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.7704 168.91 0)
+			(at 85.7165 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6984,28 +6907,6 @@
 			)
 		)
 	)
-	(global_label "Aux3"
-		(shape input)
-		(at 67.31 166.37 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cad6d952-2c1f-46dd-b659-014efa72fef9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.7704 166.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "RX carte"
 		(shape input)
 		(at 171.45 57.15 180)
@@ -7024,28 +6925,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Oil temp sensor"
-		(shape input)
-		(at 67.31 60.96 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fd8d252f-c2b3-48c2-8a48-bdcc219428f4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.7165 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -7819,6 +7698,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDS")
+		(at 67.31 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a998bc5-8685-45c2-b790-80c1d7b24499")
+		(property "Reference" "#PWR093"
+			(at 73.66 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDS"
+			(at 71.12 66.0399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
+			(at 67.31 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "18a87ba8-7588-4e9f-bd02-aef3f0cee57e")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 215.9 46.99 0)
 		(unit 1)
@@ -8012,6 +7958,73 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDS")
+		(at 67.31 58.42 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71176f39-e657-4db9-9932-ae9adcfc9377")
+		(property "Reference" "#PWR092"
+			(at 73.66 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDS"
+			(at 71.12 58.4199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDS\" , signal ground"
+			(at 67.31 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4e9a440b-066d-4cab-b881-c460396c4c3a")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
