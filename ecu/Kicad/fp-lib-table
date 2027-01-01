@@ -5,4 +5,5 @@
   (lib (name "ECU_Bosch")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU_Bosch.pretty")(options "")(descr "Bosch CJ125 SOIC24"))
   (lib (name "ECU_Lambda")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU_Lambda.pretty")(options "")(descr "PIC18F47Q84, BTF3050TE et ICSP PICkit 5"))
   (lib (name "ECU_MSPM0")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU_MSPM0.pretty")(options "")(descr "MSPM0G3507-Q1 et interfaces de la carte Speeduino"))
+  (lib (name "ECU_Power")(type "KiCad")(uri "${KIPRJMOD}/Libs/ECU_Power.pretty")(options "")(descr "Protection batterie et mesure Ub"))
 )
