@@ -6,4 +6,5 @@
   (lib (name "ECU_Lambda")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/ECU_Lambda.kicad_sym")(options "")(descr "PIC18F47Q84, BTF3050TE et ICSP PICkit 5"))
   (lib (name "ECU_MSPM0")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/ECU_MSPM0.kicad_sym")(options "")(descr "MSPM0G3507-Q1 et interfaces de la carte Speeduino"))
   (lib (name "ECU_USB")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/ECU_USB.kicad_sym")(options "")(descr "Port de programmation USB-C"))
+  (lib (name "ECU_Power")(type "KiCad")(uri "${KIPRJMOD}/Libs/Symbols/ECU_Power.kicad_sym")(options "")(descr "Protection batterie et mesure Ub"))
 )
