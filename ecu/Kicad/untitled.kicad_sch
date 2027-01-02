@@ -5078,12 +5078,6 @@
 		(uuid "11866b52-aba0-46b7-8351-44999598c532")
 	)
 	(junction
-		(at 128.27 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "151782c8-5a3d-4666-9c15-13193fa1a522")
-	)
-	(junction
 		(at 142.24 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5337,7 +5331,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 68.58) (xy 128.27 68.58)
+			(xy 116.84 68.58) (xy 130.81 68.58)
 		)
 		(stroke
 			(width 0)
@@ -5504,16 +5498,6 @@
 			(type default)
 		)
 		(uuid "38a203d7-851d-43a1-bb0e-a00f7ffd52b1")
-	)
-	(wire
-		(pts
-			(xy 128.27 68.58) (xy 116.84 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38e6ed6e-edb0-48e3-8394-0604b4b67180")
 	)
 	(wire
 		(pts
@@ -6587,16 +6571,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 57.15) (xy 128.27 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb9f900f-786e-412d-8d7d-28285816c113")
-	)
-	(wire
-		(pts
 			(xy 77.47 83.82) (xy 78.74 83.82)
 		)
 		(stroke
@@ -7041,28 +7015,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "VAGND"
-		(shape input)
-		(at 128.27 57.15 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "feeb1fec-f33e-43d1-8df3-1f6a4fbc7052")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.3029 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
