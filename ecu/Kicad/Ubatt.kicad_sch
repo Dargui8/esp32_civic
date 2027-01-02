@@ -1433,6 +1433,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ECU_Power:R_123k_RN73H2ATTD1233B25"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "123k"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.koaspeer.com/catimages/Products/RN73H/RN73H.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "RN73H2ATTD1233B25"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/koa-speer-electronics-inc/RN73H2ATTD1233B25/10078329"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "0.1% 125mW 25ppm/K AEC-Q200"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "KOA Speer Electronics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_123k_RN73H2ATTD1233B25_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ECU_Power:R_1k_AC0805FR-071KL"
 			(pin_numbers
 				(hide yes)
@@ -2092,7 +2232,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "pont div\ncoupure min 15.92V\ncoupure max 18.31V"
+	(text_box "pont div\ncoupure min 15.45V\ncoupure max 17.78V"
 		(exclude_from_sim no)
 		(at 132.08 90.17 0)
 		(size 22.86 7.62)
@@ -2293,6 +2433,16 @@
 			(type default)
 		)
 		(uuid "5108d6e5-8b95-47c4-b38b-a223aa5588a8")
+	)
+	(wire
+		(pts
+			(xy 243.84 76.2) (xy 266.7 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "528d6192-a0f1-423b-be9f-f0db64f48c19")
 	)
 	(wire
 		(pts
@@ -2594,6 +2744,28 @@
 		)
 		(uuid "f8b7e084-9e00-4df8-910f-e5594c9bc062")
 	)
+	(global_label "Heater +"
+		(shape input)
+		(at 266.7 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b0783ea-1ccd-4d73-b5f1-1ae338b85661")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.3938 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "Ub divisée"
 		(shape input)
 		(at 269.24 38.1 0)
@@ -2831,6 +3003,73 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
 					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12P")
+		(at 243.84 76.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24eae3e7-02b8-48f5-8af9-40c184d3a505")
+		(property "Reference" "#PWR0104"
+			(at 247.65 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12P"
+			(at 240.03 76.1999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12P\""
+			(at 243.84 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2ba98270-08b9-4d38-8626-2040b8bbb938")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -4028,6 +4267,112 @@
 		)
 	)
 	(symbol
+		(lib_id "ECU_Power:R_123k_RN73H2ATTD1233B25")
+		(at 130.81 69.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aea959c2-2f78-446e-b388-4539f4912f84")
+		(property "Reference" "R26"
+			(at 133.35 68.5799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "123k"
+			(at 133.35 71.1199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.koaspeer.com/catimages/Products/RN73H/RN73H.pdf"
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RN73H2ATTD1233B25"
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/koa-speer-electronics-inc/RN73H2ATTD1233B25/10078329"
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "0.1% 125mW 25ppm/K AEC-Q200"
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KOA Speer Electronics"
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f44d9ff1-b50b-41a6-b339-9eeffcc70d10")
+		)
+		(pin "2"
+			(uuid "85fda40a-bb1d-45dc-b187-a04fa3e6fb9f")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ECU_Power:LM74502QDDFRQ1")
 		(at 157.48 78.74 0)
 		(unit 1)
@@ -4422,116 +4767,6 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
 					(reference "#PWR096")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ECU_Power:R_100k_ERA-6AEB104V")
-		(at 130.81 69.85 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f48b60c8-3ef4-4507-b933-e818da40e040")
-		(property "Reference" "R26"
-			(at 133.35 68.58 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100k"
-			(at 133.35 71.12 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 133.35 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
-			(at 133.35 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 130.81 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "ERA-6AEB104V"
-			(at 133.35 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
-			(at 133.35 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Specification" "0.1% 125mW"
-			(at 133.35 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Panasonic"
-			(at 133.35 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "639f7343-1aa9-4796-ba97-04d57554c441")
-		)
-		(pin "2"
-			(uuid "966810f1-fdfd-4844-bf27-6b34dbb1dc59")
-		)
-		(instances
-			(project ""
-				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
-					(reference "R26")
 					(unit 1)
 				)
 			)
