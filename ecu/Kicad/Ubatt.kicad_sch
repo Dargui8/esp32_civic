@@ -5,6 +5,909 @@
 	(uuid "822a7c5e-86ff-4df0-b74a-2c2def281f39")
 	(paper "A4")
 	(lib_symbols
+		(symbol "ECU_MSPM0:R_10k_RC0805FR-0710KL"
+			(pin_names
+				(offset 0.8)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10k"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "RC0805FR-0710KL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_10k_RC0805FR-0710KL_0_1"
+				(rectangle
+					(start -2.54 1.05)
+					(end 2.54 -1.05)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R_10k_RC0805FR-0710KL_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.1 1.1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:C_100nF_AC0805KRX7R9BB104"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/AC0805KRX7R9BB104/5883000"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "AC0805KRX7R9BB104"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/AC0805KRX7R9BB104/5883000"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "10% X7R 50V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Yageo"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_100nF_AC0805KRX7R9BB104_1_1"
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy -0.508 -1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.778) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.572)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 4.572)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:C_100nF_CL21B104KCFWPNE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL21B104KCFWPNE_Spec.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "CL21B104KCFWPNE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=CL21B104KCFWPNE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "10% X7R 100V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro-Mechanics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_100nF_CL21B104KCFWPNE_1_1"
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy -0.508 -1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.778) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.572)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 4.572)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:C_220nF_C0805C224K5RACAUTO"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "220nF"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C224K5RACAUTO"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "C0805C224K5RACAUTO"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=C0805C224K5RACAUTO"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "10% X7R 50V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "KEMET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_220nF_C0805C224K5RACAUTO_1_1"
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy -0.508 -1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.778) (xy 0.508 -1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.572)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 4.572)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:IPD90N06S4-04"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "IPD90N06S4-04"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4-04-ds-en.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "IPD90N06S404ATMA2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/fr/products/detail/infineon-technologies/IPD90N06S404ATMA2/12718530"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Infineon Technologies"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "N-MOSFET 60 V, 3.8 mOhm max @ 10 V, DPAK, AEC-Q101"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "IPD90N06S404ATMA2 NMOS DPAK OptiMOS UB"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "IPD90N06S4-04_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IPD90N06S4-04_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ECU_Power:LM74502QDDFRQ1"
 			(pin_names
 				(offset 0.8)
@@ -250,6 +1153,718 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "ECU_Power:R_100k_ERA-6AEB104V"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100k"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "ERA-6AEB104V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "0.1% 125mW"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Panasonic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_100k_ERA-6AEB104V_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:R_10k_ERA-6AEB103V"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10k"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB103V/1465773"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "ERA-6AEB103V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB103V/1465773"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "0.1% 125mW"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Panasonic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_10k_ERA-6AEB103V_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:R_1k_AC0805FR-071KL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1k"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/AC0805FR-071KL/6006552"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "AC0805FR-071KL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/AC0805FR-071KL/6006552"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "1% 125mW"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Yageo"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_1k_AC0805FR-071KL_1_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ECU_Power:SMBJ33CA"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMBJ33CA"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMB"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "SMBJ33CA"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "DigiKey" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Specification" "33V bidirectional, 600W, 53.3V @ 11.3A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Littelfuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SMBJ33CA_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SMBJ33CA_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+12P"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+12P"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12P\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+12P_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+12P_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+BATT"
 			(power)
 			(pin_numbers
@@ -476,175 +2091,402 @@
 			)
 			(embedded_fonts no)
 		)
- (symbol "ECU_Power:SMBJ33CA" (pin_names (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
-  (property "Reference" "D" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "SMBJ33CA" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Diode_SMD:D_SMB" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "SMBJ33CA" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "DigiKey" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Specification" "33V bidirectional, 600W, 53.3V @ 11.3A" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Manufacturer" "Littelfuse" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "SMBJ33CA_0_1"
-   (polyline
-    (pts
-     (xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
-    )
-    (stroke
-     (width 0.254)
-     (type default)
-    )
-    (fill
-     (type none)
-    )
-   )
-   (polyline
-    (pts
-     (xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
-    )
-    (stroke
-     (width 0.254)
-     (type default)
-    )
-    (fill
-     (type none)
-    )
-   )
-   (polyline
-    (pts
-     (xy 1.27 0) (xy -1.27 0)
-    )
-    (stroke
-     (width 0)
-     (type default)
-    )
-    (fill
-     (type none)
-    )
-   )
-  )
-  (symbol "SMBJ33CA_1_1"
-   (pin passive line
-    (at -3.81 0 0)
-    (length 2.54)
-    (name "A1"
-     (effects
-      (font
-       (size 1.27 1.27)
-      )
-     )
-    )
-    (number "1"
-     (effects
-      (font
-       (size 1.27 1.27)
-      )
-     )
-    )
-   )
-   (pin passive line
-    (at 3.81 0 180)
-    (length 2.54)
-    (name "A2"
-     (effects
-      (font
-       (size 1.27 1.27)
-      )
-     )
-    )
-    (number "2"
-     (effects
-      (font
-       (size 1.27 1.27)
-      )
-     )
-    )
-   )
-  )
- )
- (symbol "ECU_Power:C_100nF_CL21B104KCFWPNE" (pin_names (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
-  (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "100nF" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL21B104KCFWPNE_Spec.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "CL21B104KCFWPNE" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "DigiKey" "https://www.digikey.be/en/products/result?keywords=CL21B104KCFWPNE" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Specification" "10% X7R 100V" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Manufacturer" "Samsung Electro-Mechanics" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "C_100nF_CL21B104KCFWPNE_1_1"
-   (polyline (pts (xy -0.508 1.778) (xy -0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
-   (polyline (pts (xy 0.508 1.778) (xy 0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
-   (pin passive line (at -5.08 0 0) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-   (pin passive line (at 5.08 0 180) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-  )
- )
- (symbol "ECU_Power:C_220nF_C0805C224K5RACAUTO" (pin_names (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
-  (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "220nF" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C224K5RACAUTO" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "C0805C224K5RACAUTO" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "DigiKey" "https://www.digikey.be/en/products/result?keywords=C0805C224K5RACAUTO" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Specification" "10% X7R 50V" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Manufacturer" "KEMET" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "C_220nF_C0805C224K5RACAUTO_1_1"
-   (polyline (pts (xy -0.508 1.778) (xy -0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
-   (polyline (pts (xy 0.508 1.778) (xy 0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
-   (pin passive line (at -5.08 0 0) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-   (pin passive line (at 5.08 0 180) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-  )
- )
- (symbol "ECU_Power:R_100k_ERA-6AEB104V" (pin_names (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
-  (property "Reference" "R" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "100k" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "ERA-6AEB104V" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Specification" "0.1% 125mW" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Manufacturer" "Panasonic" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "R_100k_ERA-6AEB104V_1_1"
-   (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type default)) (fill (type none)))
-   (pin passive line (at -5.08 0 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-   (pin passive line (at 5.08 0 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-  )
- )
- (symbol "ECU_Power:R_3k5_RNCF0805BKS3K50" (pin_names (hide yes)) (pin_numbers (hide yes)) (in_bom yes) (on_board yes)
-  (property "Reference" "R" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "3k5" (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Datasheet" "https://www.digikey.be/en/products/result?keywords=RNCF0805BKS3K50" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "MPN" "RNCF0805BKS3K50" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "DigiKey" "https://www.digikey.be/en/products/result?keywords=RNCF0805BKS3K50" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Specification" "0.1% 125mW" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Manufacturer" "Stackpole Electronics" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "R_3k5_RNCF0805BKS3K50_1_1"
-   (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type default)) (fill (type none)))
-   (pin passive line (at -5.08 0 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-   (pin passive line (at 5.08 0 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-  )
- )
 	)
 	(junction
-		(at 139.7 59.69)
+		(at 158.75 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23b58702-df67-4ef4-94e1-5132cf6777d7")
+	)
+	(junction
+		(at 109.22 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74bda99c-98c4-49f3-b45a-c1c1115b733a")
+	)
+	(junction
+		(at 256.54 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "767f7441-11f0-4595-8794-606d383bf082")
+	)
+	(junction
+		(at 120.65 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bae4bf7-3274-4e08-81a0-b9cfe891a670")
+	)
+	(junction
+		(at 130.81 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dd2af16-dcc0-40c3-8279-1e540951231c")
+	)
+	(junction
+		(at 139.7 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "806b1f32-4c11-457d-8e5e-015ecf08a693")
+	)
+	(junction
+		(at 120.65 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b8c3e66-bbf9-4837-8321-fe8cfa9114f8")
+	)
+	(junction
+		(at 266.7 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3e5119a-f830-4b60-92e0-e7250314245d")
+	)
+	(junction
+		(at 139.7 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b68f0369-895f-4011-a252-dfbd6fb8a2d1")
-
+	)
+	(junction
+		(at 167.64 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be2d0fbb-b0cf-47fe-b933-d56d88e5201d")
+	)
+	(junction
+		(at 130.81 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e430caf2-8d85-4112-aa1f-22a0227adf48")
+	)
+	(junction
+		(at 190.5 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4c2cf57-816e-4f68-94ce-2386391b7592")
 	)
 	(wire
 		(pts
-			(xy 139.7 50.8) (xy 177.8 50.8)
+			(xy 167.64 53.34) (xy 149.86 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "04d117f1-f989-4073-9419-32a15f76cee0")
+		(uuid "054f4fcc-c724-4f9f-bc66-aa7185ab40b0")
 	)
 	(wire
 		(pts
-			(xy 139.7 59.69) (xy 139.7 50.8)
+			(xy 170.18 76.2) (xy 185.42 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a04c8d3-ad08-4082-a171-34fbef933f6c")
+	)
+	(wire
+		(pts
+			(xy 130.81 78.74) (xy 130.81 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13b23899-8310-41f1-aab8-37cb2491c9a1")
+	)
+	(wire
+		(pts
+			(xy 139.7 62.23) (xy 139.7 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1465a5a9-f8de-4440-abe0-c5b1fe8c8835")
+	)
+	(wire
+		(pts
+			(xy 158.75 38.1) (xy 158.75 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2284e33b-5d9d-4da5-8236-31df9e2b8705")
+	)
+	(wire
+		(pts
+			(xy 139.7 62.23) (xy 176.53 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39426fc9-efb6-4d81-ae90-a825e8837622")
+	)
+	(wire
+		(pts
+			(xy 185.42 76.2) (xy 185.42 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d5b98cc-d5e2-43d8-9e08-7daa0c909e96")
+	)
+	(wire
+		(pts
+			(xy 176.53 72.39) (xy 176.53 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c71a41e-d484-4451-b95e-5c5430cd179c")
+	)
+	(wire
+		(pts
+			(xy 149.86 53.34) (xy 149.86 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5108d6e5-8b95-47c4-b38b-a223aa5588a8")
+	)
+	(wire
+		(pts
+			(xy 172.72 38.1) (xy 190.5 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55dec80b-7a4b-42eb-9fcd-765f00ffdfd5")
+	)
+	(wire
+		(pts
+			(xy 190.5 38.1) (xy 191.77 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f92d8f-99ee-462a-a730-0cc22198e6eb")
+	)
+	(wire
+		(pts
+			(xy 109.22 77.47) (xy 109.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e31c445-6892-483d-a6d8-70733b77b996")
+	)
+	(wire
+		(pts
+			(xy 139.7 73.66) (xy 139.7 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61a16e84-aec7-49d0-8429-11a9fc7674cb")
+	)
+	(wire
+		(pts
+			(xy 120.65 62.23) (xy 120.65 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bbc9aaf-31c9-476b-8593-655a2261baf6")
+	)
+	(wire
+		(pts
+			(xy 120.65 62.23) (xy 130.81 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cdf04e5-c612-4d2b-95bb-bf49df65f969")
+	)
+	(wire
+		(pts
+			(xy 176.53 73.66) (xy 170.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70914638-50d9-45a8-b0a8-62732e27a32e")
+	)
+	(wire
+		(pts
+			(xy 158.75 27.94) (xy 203.2 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a98f17f-a8f2-441f-bf52-df5642cf54c8")
+	)
+	(wire
+		(pts
+			(xy 130.81 62.23) (xy 139.7 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92022bc5-2408-4539-bc16-4e026a4f30ff")
+	)
+	(wire
+		(pts
+			(xy 203.2 27.94) (xy 203.2 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "956e06dc-0a7a-4955-8369-5c85618a3c25")
+	)
+	(wire
+		(pts
+			(xy 167.64 45.72) (xy 167.64 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "974d1a13-10f4-4f3e-bde4-79c763515cca")
+	)
+	(wire
+		(pts
+			(xy 120.65 78.74) (xy 120.65 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9942a787-153b-4587-be23-e8aebd768b27")
+	)
+	(wire
+		(pts
+			(xy 130.81 78.74) (xy 144.78 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0af790d-88a2-4aaf-b65f-cab15c2e7650")
+	)
+	(wire
+		(pts
+			(xy 130.81 91.44) (xy 130.81 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6068439-ee4b-4d68-8ebb-c126563da54b")
+	)
+	(wire
+		(pts
+			(xy 130.81 62.23) (xy 130.81 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af587abd-f3d4-4223-ab61-02984abba86f")
+	)
+	(wire
+		(pts
+			(xy 158.75 38.1) (xy 162.56 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b151c9ae-d0a6-47ba-a327-690b14357e6a")
+	)
+	(wire
+		(pts
+			(xy 109.22 62.23) (xy 109.22 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6f70c92-c68b-4cd7-b489-9e46017704f4")
+	)
+	(wire
+		(pts
+			(xy 130.81 74.93) (xy 130.81 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba6e6e8f-49f1-49d7-b7fa-42e6563bd078")
+	)
+	(wire
+		(pts
+			(xy 203.2 78.74) (xy 170.18 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0d2b5f8-029e-4826-9b8c-558d8d49e1b3")
+	)
+	(wire
+		(pts
+			(xy 185.42 53.34) (xy 167.64 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f2897c-5e21-4322-9e4b-6cf86516049a")
+	)
+	(wire
+		(pts
+			(xy 109.22 93.98) (xy 120.65 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9b510c5-3e5a-4818-9833-5edaeafd8da9")
+	)
+	(wire
+		(pts
+			(xy 120.65 93.98) (xy 130.81 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc3f4095-a2e6-4c9d-82c6-75f34304dd3a")
+	)
+	(wire
+		(pts
+			(xy 154.94 38.1) (xy 158.75 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce84f92d-a154-4902-87d4-a2f231bbffdb")
+	)
+	(wire
+		(pts
+			(xy 139.7 38.1) (xy 139.7 62.23)
 		)
 		(stroke
 			(width 0)
@@ -654,7 +2496,47 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 59.69) (xy 109.22 59.69)
+			(xy 139.7 73.66) (xy 144.78 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de0e1059-ecdb-4909-9110-aa77fab57960")
+	)
+	(wire
+		(pts
+			(xy 139.7 76.2) (xy 144.78 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78694ed-6274-4ec3-9b3d-6db9b4a1d7c1")
+	)
+	(wire
+		(pts
+			(xy 269.24 38.1) (xy 266.7 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef0d38df-f1d1-4035-a6a1-485e76d377c3")
+	)
+	(wire
+		(pts
+			(xy 144.78 38.1) (xy 139.7 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef959607-331b-4adc-82ae-3de64ac3eee6")
+	)
+	(wire
+		(pts
+			(xy 106.68 62.23) (xy 109.22 62.23)
 		)
 		(stroke
 			(width 0)
@@ -662,18 +2544,50 @@
 		)
 		(uuid "f8441b59-538c-414a-a423-3c1bd2950b8b")
 	)
+	(wire
+		(pts
+			(xy 109.22 62.23) (xy 120.65 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8b7e084-9e00-4df8-910f-e5594c9bc062")
+	)
+	(global_label "Ub divisée"
+		(shape input)
+		(at 269.24 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d422e45-4874-4800-bcb2-7effc9990126")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 282.2038 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
-		(at 144.78 81.28 0)
+		(at 266.7 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5c2eb4cf-1b1e-4c77-94e1-752fc9db4429")
-		(property "Reference" "#PWR097"
-			(at 144.78 87.63 0)
+		(uuid "0dc0f274-b13e-4abc-becd-fcbc5a30a0cb")
+		(property "Reference" "#PWR0103"
+			(at 266.7 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -682,7 +2596,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 86.36 0)
+			(at 266.7 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -690,7 +2604,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 81.28 0)
+			(at 266.7 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -699,7 +2613,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 81.28 0)
+			(at 266.7 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -708,7 +2622,576 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 81.28 0)
+			(at 266.7 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3681030d-6352-4cdb-ad82-5471bdc42192")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_MSPM0:R_10k_RC0805FR-0710KL")
+		(at 130.81 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a7f5079-e55c-4a55-859c-3317f43e09ed")
+		(property "Reference" "R27"
+			(at 133.35 85.0899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 133.35 87.6299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 130.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 130.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 130.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/RC0805FR-0710KL/727535"
+			(at 130.81 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9d67a8a2-c0d1-448c-9b35-335b6b048f2f")
+		)
+		(pin "2"
+			(uuid "691615ff-fc50-4717-a2ec-b6960f41dbf6")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 256.54 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b569b07-3429-4e81-a6da-d94f430e4975")
+		(property "Reference" "#PWR0102"
+			(at 256.54 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 256.54 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "87ab0d1d-2fd0-45a0-91b9-92fe708d1ca3")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "25e76524-0078-40ad-9ff5-ba846a1ff9c9")
+		(property "Reference" "#PWR098"
+			(at 120.65 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c29be9d-03c8-4091-a28e-fc61007093ce")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12P")
+		(at 246.38 38.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28920275-5e53-4d01-ac7a-40e8b0169624")
+		(property "Reference" "#PWR0101"
+			(at 250.19 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12P"
+			(at 242.57 38.0999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12P\""
+			(at 246.38 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "11b41daf-bf7b-48e3-acb7-2c6a40826ac4")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:C_220nF_C0805C224K5RACAUTO")
+		(at 176.53 67.31 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "31815687-aee6-404f-83be-716f2adb5da5")
+		(property "Reference" "C22"
+			(at 179.07 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "220nF"
+			(at 179.07 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 179.07 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C224K5RACAUTO"
+			(at 179.07 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 176.53 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K5RACAUTO"
+			(at 179.07 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=C0805C224K5RACAUTO"
+			(at 179.07 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Specification" "10% X7R 50V"
+			(at 179.07 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 179.07 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4ba75f65-75f7-44b2-8b91-da224b22216d")
+		)
+		(pin "2"
+			(uuid "a1ecc2b6-4f44-4296-ad0f-6656d194e21a")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:C_220nF_C0805C224K5RACAUTO")
+		(at 190.5 43.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "44a76f45-acff-4d70-9653-21cee7cd643a")
+		(property "Reference" "C23"
+			(at 193.04 41.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "220nF"
+			(at 193.04 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C224K5RACAUTO"
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0805C224K5RACAUTO"
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=C0805C224K5RACAUTO"
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Specification" "10% X7R 50V"
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dcf236eb-ea1a-4167-b80c-b9095a68c7ad")
+		)
+		(pin "2"
+			(uuid "3794134f-db4f-48a6-8630-472bac7fb7c4")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c2eb4cf-1b1e-4c77-94e1-752fc9db4429")
+		(property "Reference" "#PWR097"
+			(at 144.78 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -729,33 +3212,143 @@
 		)
 	)
 	(symbol
-		(lib_id "ECU_Power:LM74502QDDFRQ1")
-		(at 157.48 76.2 0)
+		(lib_id "ECU_Power:C_100nF_CL21B104KCFWPNE")
+		(at 120.65 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5f09e057-5f82-4573-8ff4-f6339ed1ba8c")
+		(property "Reference" "C21"
+			(at 123.19 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 123.19 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL21B104KCFWPNE_Spec.pdf"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KCFWPNE"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=CL21B104KCFWPNE"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Specification" "10% X7R 100V"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6c6eff4a-4315-497d-95aa-9c868c1d0517")
+		)
+		(pin "2"
+			(uuid "868fecf8-aa83-4f12-856d-8cff22fdf7c3")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:IPD90N06S4-04")
+		(at 149.86 40.64 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bf440c91-f834-4b6f-b5d0-d72907d55496")
-		(property "Reference" "U6"
-			(at 157.48 63.5 0)
+		(uuid "653bccf0-4ed4-45b1-9fb4-a1d136acab3b")
+		(property "Reference" "Q1"
+			(at 149.86 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "LM74502QDDFRQ1"
-			(at 157.48 66.04 0)
+		(property "Value" "IPD90N06S4-04"
+			(at 149.86 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "ECU_Power:TI_DDF0008A"
-			(at 157.48 76.2 0)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 149.86 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -763,8 +3356,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm74502-q1.pdf"
-			(at 157.48 76.2 0)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4-04-ds-en.pdf"
+			(at 149.86 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -773,7 +3366,673 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 76.2 0)
+			(at 149.86 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "IPD90N06S404ATMA2"
+			(at 149.86 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/fr/products/detail/infineon-technologies/IPD90N06S404ATMA2/12718530"
+			(at 149.86 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
+			(at 149.86 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "N-MOSFET 60 V, 3.8 mOhm max @ 10 V, DPAK, AEC-Q101"
+			(at 149.86 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8a104ca6-419a-4199-97cc-a37c8fed96ed")
+		)
+		(pin "1"
+			(uuid "cfec7390-42e9-4c5d-aaa1-13a23a2614a9")
+		)
+		(pin "3"
+			(uuid "522aaaa1-1e28-41a4-9ef6-9703ef4063b2")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:R_100k_ERA-6AEB104V")
+		(at 251.46 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d1a15ff-7152-4eec-a116-617358770264")
+		(property "Reference" "R29"
+			(at 251.46 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 251.46 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERA-6AEB104V"
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "0.1% 125mW"
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 251.46 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b269afc6-36d7-430b-ac97-861bcd22aa8e")
+		)
+		(pin "2"
+			(uuid "c8b38e91-5196-476b-a610-5c23e9a1744d")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 190.5 48.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d6dbfd2-28ed-4bc9-bdd0-d20187987cd6")
+		(property "Reference" "#PWR09"
+			(at 190.5 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.5 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3529fa64-763f-4956-9662-4017e7bcccbb")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:C_100nF_AC0805KRX7R9BB104")
+		(at 266.7 43.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b1e1dc3-29de-4249-83c4-5beb3ce6f46a")
+		(property "Reference" "C24"
+			(at 270.51 41.9099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 270.51 44.4499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/AC0805KRX7R9BB104/5883000"
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AC0805KRX7R9BB104"
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/AC0805KRX7R9BB104/5883000"
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "10% X7R 50V"
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 266.7 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1b4b9595-91c7-4e9d-bbf6-c90e34c171f2")
+		)
+		(pin "2"
+			(uuid "b9b0201d-bb37-4fef-9add-9bac4a78ed38")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:R_10k_ERA-6AEB103V")
+		(at 256.54 43.18 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8fa83b86-1dda-41b3-9659-2cbc64ff423f")
+		(property "Reference" "R30"
+			(at 259.08 41.9099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 259.08 44.4499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB103V/1465773"
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERA-6AEB103V"
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB103V/1465773"
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "0.1% 125mW"
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 256.54 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ad0c06dc-a5a5-412e-9423-5c22141a2d09")
+		)
+		(pin "1"
+			(uuid "4282eb0b-433c-45cb-b7b3-6472e574c82e")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12P")
+		(at 191.77 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a60f872-45d4-4e0d-970c-cbca9526341d")
+		(property "Reference" "#PWR099"
+			(at 187.96 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12P"
+			(at 195.58 38.0999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 191.77 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12P\""
+			(at 191.77 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b1642550-a123-4719-9921-c796436aa126")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:SMBJ33CA")
+		(at 109.22 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9bdaae38-49bf-46fa-aeb1-a6fc61056687")
+		(property "Reference" "D1"
+			(at 106.68 72.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMBJ33CA"
+			(at 106.68 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB"
+			(at 111.76 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009"
+			(at 111.76 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMBJ33CA"
+			(at 111.76 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009"
+			(at 111.76 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Specification" "33V bidirectional, 600W, 53.3V @ 11.3A"
+			(at 111.76 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 111.76 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e6d3c8e4-fde5-4378-bdf6-906dd406db6a")
+		)
+		(pin "2"
+			(uuid "6e1dcfea-961e-462e-9d7f-48959327794e")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:LM74502QDDFRQ1")
+		(at 157.48 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bf440c91-f834-4b6f-b5d0-d72907d55496")
+		(property "Reference" "U6"
+			(at 157.48 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM74502QDDFRQ1"
+			(at 157.48 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ECU_Power:TI_DDF0008A"
+			(at 157.48 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm74502-q1.pdf"
+			(at 157.48 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -782,7 +4041,7 @@
 			)
 		)
 		(property "MPN" "LM74502QDDFRQ1"
-			(at 157.48 76.2 0)
+			(at 157.48 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -791,7 +4050,7 @@
 			)
 		)
 		(property "DigiKey" "https://www.digikey.be/en/products/detail/texas-instruments/LM74502QDDFRQ1/16553864"
-			(at 157.48 76.2 0)
+			(at 157.48 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -800,7 +4059,7 @@
 			)
 		)
 		(property "Specification" "Protection batterie LM74502-Q1, DDF0008A"
-			(at 157.48 76.2 0)
+			(at 157.48 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -809,7 +4068,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 157.48 76.2 0)
+			(at 157.48 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -851,8 +4110,219 @@
 		)
 	)
 	(symbol
+		(lib_id "ECU_Power:IPD90N06S4-04")
+		(at 167.64 40.64 270)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c3e6a7c9-2e10-4dea-b8d9-baee49224f62")
+		(property "Reference" "Q2"
+			(at 167.64 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "IPD90N06S4-04"
+			(at 167.64 34.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/10/49/infineon-ipd90n06s4-04-ds-en.pdf"
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "IPD90N06S404ATMA2"
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/fr/products/detail/infineon-technologies/IPD90N06S404ATMA2/12718530"
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon Technologies"
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "N-MOSFET 60 V, 3.8 mOhm max @ 10 V, DPAK, AEC-Q101"
+			(at 167.64 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "90e2aed0-487d-4500-8678-661670bdbf88")
+		)
+		(pin "1"
+			(uuid "1e827ac9-5e41-4035-a38a-528c921ce1a4")
+		)
+		(pin "3"
+			(uuid "6ae8eef8-6f56-452e-a18f-da67b2425dbb")
+		)
+		(instances
+			(project "connecteur speeduino temporaire avec option cj125"
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ECU_Power:R_1k_AC0805FR-071KL")
+		(at 261.62 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce20adb8-fc34-4fd3-a7e9-2694a54e474c")
+		(property "Reference" "R28"
+			(at 261.62 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 261.62 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/yageo/AC0805FR-071KL/6006552"
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AC0805FR-071KL"
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/yageo/AC0805FR-071KL/6006552"
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Specification" "1% 125mW"
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 261.62 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ae9e82ca-6312-48d7-b032-96578ba63cbf")
+		)
+		(pin "2"
+			(uuid "590c383e-d451-4707-b8d7-e2d2437969f2")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+BATT")
-		(at 106.68 59.69 90)
+		(at 106.68 62.23 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -861,7 +4331,7 @@
 		(fields_autoplaced yes)
 		(uuid "d37e19a6-dab3-4920-91b8-04d90cfaaedf")
 		(property "Reference" "#PWR096"
-			(at 110.49 59.69 0)
+			(at 110.49 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -870,7 +4340,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 102.87 59.6899 90)
+			(at 102.87 62.2299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -879,7 +4349,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 59.69 0)
+			(at 106.68 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -888,7 +4358,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 59.69 0)
+			(at 106.68 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -897,7 +4367,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 106.68 59.69 0)
+			(at 106.68 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -917,98 +4387,114 @@
 			)
 		)
 	)
-	(symbol (lib_id "ECU_Power:SMBJ33CA") (at 109.22 71.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9bdaae38-49bf-46fa-aeb1-a6fc61056687")
-		(property "Reference" "D1" (at 106.68 69.85 90) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "SMBJ33CA" (at 106.68 72.39 90) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "Diode_SMD:D_SMB" (at 111.76 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Datasheet" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009" (at 111.76 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "MPN" "SMBJ33CA" (at 111.76 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "DigiKey" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009" (at 111.76 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Specification" "33V bidirectional, 600W, 53.3V @ 11.3A" (at 111.76 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Manufacturer" "Littelfuse" (at 111.76 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(pin "1" (uuid "e6d3c8e4-fde5-4378-bdf6-906dd406db6a")) (pin "2" (uuid "6e1dcfea-961e-462e-9d7f-48959327794e"))
-		(instances (project "" (path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230" (reference "D1") (unit 1))))
+	(symbol
+		(lib_id "ECU_Power:R_100k_ERA-6AEB104V")
+		(at 130.81 69.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f48b60c8-3ef4-4507-b933-e818da40e040")
+		(property "Reference" "R26"
+			(at 133.35 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100k"
+			(at 133.35 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ERA-6AEB104V"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Specification" "0.1% 125mW"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 133.35 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "639f7343-1aa9-4796-ba97-04d57554c441")
+		)
+		(pin "2"
+			(uuid "966810f1-fdfd-4844-bf27-6b34dbb1dc59")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(symbol (lib_id "ECU_Power:C_100nF_CL21B104KCFWPNE") (at 120.65 71.12 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5f09e057-5f82-4573-8ff4-f6339ed1ba8c")
-		(property "Reference" "C21" (at 123.19 69.85 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Value" "100nF" (at 123.19 72.39 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 123.19 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL21B104KCFWPNE_Spec.pdf" (at 123.19 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "MPN" "CL21B104KCFWPNE" (at 123.19 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=CL21B104KCFWPNE" (at 123.19 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Specification" "10% X7R 100V" (at 123.19 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Manufacturer" "Samsung Electro-Mechanics" (at 123.19 72.39 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(pin "1" (uuid "6c6eff4a-4315-497d-95aa-9c868c1d0517")) (pin "2" (uuid "868fecf8-aa83-4f12-856d-8cff22fdf7c3"))
-		(instances (project "" (path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230" (reference "C21") (unit 1))))
-	)
-	(symbol (lib_id "ECU_Power:C_220nF_C0805C224K5RACAUTO") (at 176.53 64.77 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "31815687-aee6-404f-83be-716f2adb5da5")
-		(property "Reference" "C22" (at 179.07 63.5 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Value" "220nF" (at 179.07 66.04 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 179.07 66.04 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C224K5RACAUTO" (at 179.07 66.04 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "MPN" "C0805C224K5RACAUTO" (at 179.07 66.04 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=C0805C224K5RACAUTO" (at 179.07 66.04 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Specification" "10% X7R 50V" (at 179.07 66.04 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Manufacturer" "KEMET" (at 179.07 66.04 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(pin "1" (uuid "4ba75f65-75f7-44b2-8b91-da224b22216d")) (pin "2" (uuid "a1ecc2b6-4f44-4296-ad0f-6656d194e21a"))
-		(instances (project "" (path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230" (reference "C22") (unit 1))))
-	)
-	(symbol (lib_id "ECU_Power:R_100k_ERA-6AEB104V") (at 130.81 67.31 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f48b60c8-3ef4-4507-b933-e818da40e040")
-		(property "Reference" "R26" (at 133.35 66.04 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Value" "100k" (at 133.35 68.58 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 133.35 68.58 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Datasheet" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995" (at 133.35 68.58 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "MPN" "ERA-6AEB104V" (at 133.35 68.58 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "DigiKey" "https://www.digikey.be/en/products/detail/panasonic-industry/ERA-6AEB104V/1465995" (at 133.35 68.58 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Specification" "0.1% 125mW" (at 133.35 68.58 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Manufacturer" "Panasonic" (at 133.35 68.58 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(pin "1" (uuid "639f7343-1aa9-4796-ba97-04d57554c441")) (pin "2" (uuid "966810f1-fdfd-4844-bf27-6b34dbb1dc59"))
-		(instances (project "" (path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230" (reference "R26") (unit 1))))
-	)
-	(symbol (lib_id "ECU_Power:R_3k5_RNCF0805BKS3K50") (at 130.81 83.82 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c24baae4-8d9f-4f8b-a1cb-3ee926a86476")
-		(property "Reference" "R27" (at 133.35 82.55 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Value" "3k5" (at 133.35 85.09 90) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 133.35 85.09 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Datasheet" "https://www.digikey.be/en/products/result?keywords=RNCF0805BKS3K50" (at 133.35 85.09 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "MPN" "RNCF0805BKS3K50" (at 133.35 85.09 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "DigiKey" "https://www.digikey.be/en/products/result?keywords=RNCF0805BKS3K50" (at 133.35 85.09 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Specification" "0.1% 125mW" (at 133.35 85.09 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(property "Manufacturer" "Stackpole Electronics" (at 133.35 85.09 0) (effects (font (size 1.27 1.27)) (justify left)(hide yes)))
-		(pin "1" (uuid "ac0c1bd5-6bc5-4d05-afb8-8ae3414022ae")) (pin "2" (uuid "f43c7619-2daa-408e-981f-4bdb321b21c3"))
-		(instances (project "" (path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230" (reference "R27") (unit 1))))
-	)
-	(symbol (lib_id "power:GND") (at 120.65 91.44 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "25e76524-0078-40ad-9ff5-ba846a1ff9c9")
-		(property "Reference" "#PWR098" (at 120.65 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Value" "GND" (at 120.65 96.52 0) (effects (font (size 1.27 1.27)) ))
-		(pin "1" (uuid "8c29be9d-03c8-4091-a28e-fc61007093ce")) 
-		(instances (project "" (path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24/86969e4b-d135-4d77-801f-78ee0dff5230" (reference "#PWR098") (unit 1))))
-	)
-	(junction (at 109.22 59.69) (diameter 0) (color 0 0 0 0) (uuid "74bda99c-98c4-49f3-b45a-c1c1115b733a"))
-	(wire (pts (xy 109.22 59.69) (xy 120.65 59.69)) (stroke (width 0) (type default)) (uuid "f8b7e084-9e00-4df8-910f-e5594c9bc062"))
-	(junction (at 120.65 59.69) (diameter 0) (color 0 0 0 0) (uuid "7bae4bf7-3274-4e08-81a0-b9cfe891a670"))
-	(wire (pts (xy 120.65 59.69) (xy 130.81 59.69)) (stroke (width 0) (type default)) (uuid "6cdf04e5-c612-4d2b-95bb-bf49df65f969"))
-	(junction (at 130.81 59.69) (diameter 0) (color 0 0 0 0) (uuid "e430caf2-8d85-4112-aa1f-22a0227adf48"))
-	(wire (pts (xy 130.81 59.69) (xy 139.7 59.69)) (stroke (width 0) (type default)) (uuid "92022bc5-2408-4539-bc16-4e026a4f30ff"))
-	(wire (pts (xy 139.7 59.69) (xy 176.53 59.69)) (stroke (width 0) (type default)) (uuid "39426fc9-efb6-4d81-ae90-a825e8837622"))
-	(wire (pts (xy 109.22 59.69) (xy 109.22 67.31)) (stroke (width 0) (type default)) (uuid "b6f70c92-c68b-4cd7-b489-9e46017704f4"))
-	(wire (pts (xy 109.22 74.93) (xy 109.22 91.44)) (stroke (width 0) (type default)) (uuid "5e31c445-6892-483d-a6d8-70733b77b996"))
-	(wire (pts (xy 120.65 59.69) (xy 120.65 66.04)) (stroke (width 0) (type default)) (uuid "6bbc9aaf-31c9-476b-8593-655a2261baf6"))
-	(wire (pts (xy 120.65 76.2) (xy 120.65 91.44)) (stroke (width 0) (type default)) (uuid "9942a787-153b-4587-be23-e8aebd768b27"))
-	(wire (pts (xy 109.22 91.44) (xy 120.65 91.44)) (stroke (width 0) (type default)) (uuid "c9b510c5-3e5a-4818-9833-5edaeafd8da9"))
-	(wire (pts (xy 120.65 91.44) (xy 130.81 91.44)) (stroke (width 0) (type default)) (uuid "cc3f4095-a2e6-4c9d-82c6-75f34304dd3a"))
-	(junction (at 120.65 91.44) (diameter 0) (color 0 0 0 0) (uuid "8b8c3e66-bbf9-4837-8321-fe8cfa9114f8"))
-	(wire (pts (xy 130.81 59.69) (xy 130.81 62.23)) (stroke (width 0) (type default)) (uuid "af587abd-f3d4-4223-ab61-02984abba86f"))
-	(wire (pts (xy 130.81 72.39) (xy 130.81 76.2)) (stroke (width 0) (type default)) (uuid "ba6e6e8f-49f1-49d7-b7fa-42e6563bd078"))
-	(wire (pts (xy 130.81 76.2) (xy 130.81 78.74)) (stroke (width 0) (type default)) (uuid "13b23899-8310-41f1-aab8-37cb2491c9a1"))
-	(junction (at 130.81 76.2) (diameter 0) (color 0 0 0 0) (uuid "7dd2af16-dcc0-40c3-8279-1e540951231c"))
-	(wire (pts (xy 130.81 76.2) (xy 144.78 76.2)) (stroke (width 0) (type default)) (uuid "a0af790d-88a2-4aaf-b65f-cab15c2e7650"))
-	(wire (pts (xy 130.81 88.9) (xy 130.81 91.44)) (stroke (width 0) (type default)) (uuid "a6068439-ee4b-4d68-8ebb-c126563da54b"))
-	(wire (pts (xy 139.7 59.69) (xy 139.7 71.12)) (stroke (width 0) (type default)) (uuid "1465a5a9-f8de-4440-abe0-c5b1fe8c8835"))
-	(wire (pts (xy 139.7 71.12) (xy 144.78 71.12)) (stroke (width 0) (type default)) (uuid "de0e1059-ecdb-4909-9110-aa77fab57960"))
-	(junction (at 139.7 71.12) (diameter 0) (color 0 0 0 0) (uuid "806b1f32-4c11-457d-8e5e-015ecf08a693"))
-	(wire (pts (xy 139.7 71.12) (xy 139.7 73.66)) (stroke (width 0) (type default)) (uuid "61a16e84-aec7-49d0-8429-11a9fc7674cb"))
-	(wire (pts (xy 139.7 73.66) (xy 144.78 73.66)) (stroke (width 0) (type default)) (uuid "e78694ed-6274-4ec3-9b3d-6db9b4a1d7c1"))
-	(wire (pts (xy 176.53 69.85) (xy 176.53 71.12)) (stroke (width 0) (type default)) (uuid "4c71a41e-d484-4451-b95e-5c5430cd179c"))
-	(wire (pts (xy 176.53 71.12) (xy 170.18 71.12)) (stroke (width 0) (type default)) (uuid "70914638-50d9-45a8-b0a8-62732e27a32e"))
-	(text "Exemple TI 10-1 • Seuil OV nominal de 37 V avec R26 et R27.\nRevoir le seuil avant de raccorder le CJ125." (exclude_from_sim no) (at 139.7 92.71 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "76fb57bc-a199-4bf9-9ef1-7d6ac428282d"))
 )
