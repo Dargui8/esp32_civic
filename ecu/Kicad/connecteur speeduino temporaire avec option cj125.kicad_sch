@@ -3003,6 +3003,132 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "ECU_Aptiv:HCCPHPE24BKA90F"
 			(pin_names
 				(offset 1.016)
@@ -4477,6 +4603,179 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDPWR"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GNDPWR"
+				(at 0 -3.302 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GNDPWR_0_1"
+				(polyline
+					(pts
+						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDPWR_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GNDS"
 			(power)
 			(pin_numbers
@@ -4604,6 +4903,12 @@
 		(uuid "f56bd7d1-e4b2-4cfb-bf6b-5f5ebfbce684")
 	)
 	(junction
+		(at 261.62 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7da326a-de6e-41fc-881f-4f0fc67f931d")
+	)
+	(junction
 		(at 143.51 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4712,6 +5017,16 @@
 			(type default)
 		)
 		(uuid "0bef65b2-8f5a-4879-b68a-b7accde932d1")
+	)
+	(wire
+		(pts
+			(xy 261.62 17.78) (xy 261.62 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d5d7aeb-f4e6-45de-965c-c4c79170f277")
 	)
 	(wire
 		(pts
@@ -5055,6 +5370,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 20.32) (xy 252.73 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45054c48-f5bc-4aaa-a801-65f715984277")
+	)
+	(wire
+		(pts
 			(xy 67.31 43.18) (xy 120.65 43.18)
 		)
 		(stroke
@@ -5082,6 +5407,16 @@
 			(type default)
 		)
 		(uuid "4704096e-5abd-4ffb-81f5-4ae457301270")
+	)
+	(wire
+		(pts
+			(xy 245.11 17.78) (xy 245.11 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4836aded-7445-4045-935a-236753687baa")
 	)
 	(wire
 		(pts
@@ -6325,6 +6660,16 @@
 	)
 	(wire
 		(pts
+			(xy 257.81 20.32) (xy 261.62 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e432e7bd-bb2e-4db7-af7b-4df23923a77a")
+	)
+	(wire
+		(pts
 			(xy 87.63 138.43) (xy 67.31 138.43)
 		)
 		(stroke
@@ -6402,6 +6747,16 @@
 			(type default)
 		)
 		(uuid "eb4c2bdf-b257-4190-a047-bc5775c42eae")
+	)
+	(wire
+		(pts
+			(xy 261.62 20.32) (xy 261.62 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb9831e4-f1bf-41a9-b7d3-26be86e650ee")
 	)
 	(wire
 		(pts
@@ -7003,6 +7358,73 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
 					(reference "[J1]5V")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 255.27 20.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "0abe6970-f8a9-45f2-a805-51775e9932d9")
+		(property "Reference" "NT1"
+			(at 255.27 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 255.27 18.288 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 255.27 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 255.27 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "39555123-5a8b-4e1d-b7d8-0cf0aa31b881")
+		)
+		(pin "1"
+			(uuid "b4684f59-cf7e-4c8a-9d4a-546bbb58a311")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
+					(reference "NT1")
 					(unit 1)
 				)
 			)
@@ -7700,16 +8122,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 24.13 180)
+		(at 261.62 17.78 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4854bb34-08c4-4bd7-aac8-6073af482df3")
 		(property "Reference" "#PWR02"
-			(at 261.62 17.78 0)
+			(at 261.62 11.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7718,7 +8139,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 19.05 0)
+			(at 261.62 13.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7726,7 +8147,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 24.13 0)
+			(at 261.62 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7735,7 +8156,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 24.13 0)
+			(at 261.62 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7744,7 +8165,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 261.62 24.13 0)
+			(at 261.62 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8382,6 +8803,72 @@
 			(project ""
 				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
 					(reference "[J8]12V")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 245.11 17.78 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9556fdba-410f-4b47-93db-601b279b3d27")
+		(property "Reference" "#PWR095"
+			(at 245.11 12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 245.237 13.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 245.11 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e8b0dc3-b87a-49b0-b9b1-b07f9c87610f")
+		)
+		(instances
+			(project ""
+				(path "/923e70ae-dc7d-4c1e-8835-6fe0ddb19c24"
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
