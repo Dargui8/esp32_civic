@@ -330,4 +330,137 @@
    )
   )
  )
+ (symbol "SMBJ33CA" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes)
+  (property "Reference" "D" (id 0) (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "SMBJ33CA" (id 1) (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Diode_SMD:D_SMB" (id 2) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Datasheet" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009" (id 3) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "MPN" "SMBJ33CA" (id 4) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "DigiKey" "https://www.digikey.be/en/products/detail/littelfuse-inc/SMBJ33CA/286009" (id 5) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Specification" "33V bidirectional, 600W, 53.3V @ 11.3A" (id 6) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Manufacturer" "Littelfuse" (id 7) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (symbol "SMBJ33CA_0_1"
+   (polyline
+    (pts
+     (xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+    )
+    (stroke
+     (width 0.254)
+     (type default)
+    )
+    (fill
+     (type none)
+    )
+   )
+   (polyline
+    (pts
+     (xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+    )
+    (stroke
+     (width 0.254)
+     (type default)
+    )
+    (fill
+     (type none)
+    )
+   )
+   (polyline
+    (pts
+     (xy 1.27 0) (xy -1.27 0)
+    )
+    (stroke
+     (width 0)
+     (type default)
+    )
+    (fill
+     (type none)
+    )
+   )
+  )
+  (symbol "SMBJ33CA_1_1"
+   (pin passive line
+    (at -3.81 0 0)
+    (length 2.54)
+    (name "A1"
+     (effects
+      (font
+       (size 1.27 1.27)
+      )
+     )
+    )
+    (number "1"
+     (effects
+      (font
+       (size 1.27 1.27)
+      )
+     )
+    )
+   )
+   (pin passive line
+    (at 3.81 0 180)
+    (length 2.54)
+    (name "A2"
+     (effects
+      (font
+       (size 1.27 1.27)
+      )
+     )
+    )
+    (number "2"
+     (effects
+      (font
+       (size 1.27 1.27)
+      )
+     )
+    )
+   )
+  )
+ )
+ (symbol "C_100nF_CL21B104KCFWPNE" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes)
+  (property "Reference" "C" (id 0) (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "100nF" (id 1) (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (id 2) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL21B104KCFWPNE_Spec.pdf" (id 3) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "MPN" "CL21B104KCFWPNE" (id 4) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "DigiKey" "https://www.digikey.be/en/products/result?keywords=CL21B104KCFWPNE" (id 5) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Specification" "10% X7R 100V" (id 6) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Manufacturer" "Samsung Electro-Mechanics" (id 7) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (symbol "C_100nF_CL21B104KCFWPNE_1_1"
+   (polyline (pts (xy -0.508 1.778) (xy -0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
+   (polyline (pts (xy 0.508 1.778) (xy 0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
+   (pin passive line (at -5.08 0 0) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+   (pin passive line (at 5.08 0 180) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+  )
+ )
+ (symbol "C_220nF_C0805C224K5RACAUTO" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes)
+  (property "Reference" "C" (id 0) (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "220nF" (id 1) (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (id 2) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Datasheet" "https://search.kemet.com/component-documentation/download/specsheet/C0805C224K5RACAUTO" (id 3) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "MPN" "C0805C224K5RACAUTO" (id 4) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "DigiKey" "https://www.digikey.be/en/products/result?keywords=C0805C224K5RACAUTO" (id 5) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Specification" "10% X7R 50V" (id 6) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Manufacturer" "KEMET" (id 7) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (symbol "C_220nF_C0805C224K5RACAUTO_1_1"
+   (polyline (pts (xy -0.508 1.778) (xy -0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
+   (polyline (pts (xy 0.508 1.778) (xy 0.508 -1.778)) (stroke (width 0.508) (type default)) (fill (type none)))
+   (pin passive line (at -5.08 0 0) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+   (pin passive line (at 5.08 0 180) (length 4.572) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+  )
+ )
+ (symbol "R_3k5_RNCF0805BKS3K50" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes)
+  (property "Reference" "R" (id 0) (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "3k5" (id 1) (at 0 -2.54 0) (effects (font (size 1.27 1.27))))
+  (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (id 2) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Datasheet" "https://www.digikey.be/en/products/result?keywords=RNCF0805BKS3K50" (id 3) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "MPN" "RNCF0805BKS3K50" (id 4) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "DigiKey" "https://www.digikey.be/en/products/result?keywords=RNCF0805BKS3K50" (id 5) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Specification" "0.1% 125mW" (id 6) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Manufacturer" "Stackpole Electronics" (id 7) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+  (symbol "R_3k5_RNCF0805BKS3K50_1_1"
+   (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type default)) (fill (type none)))
+   (pin passive line (at -5.08 0 0) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+   (pin passive line (at 5.08 0 180) (length 2.54) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+  )
+ )
 )
